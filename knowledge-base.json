@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sourceCount": 30,
-  "chunkCount": 318,
+  "sourceCount": 36,
+  "chunkCount": 408,
   "chunks": [
     {
       "id": "be132736f3712a71",
@@ -1570,6 +1570,114 @@
       "content": "I originally started thinking about this simply because a Sudoku board looks suspiciously like a matrix.\n\nBut following that thought reveals something deeper.\n\nThe ordinary $9\\times9$ representation exposes row and column structure. A $9\\times9\\times9$ binary representation turns the rules into linear constraints. Flattening that tensor produces a binary feasibility system, while viewing cells as vertices transforms the same puzzle into graph coloring.\n\nNone of these representations necessarily produces a better Sudoku solver than highly optimized existing algorithms. That is not really the interesting part.\n\nWhat I find more interesting is how changing the mathematical representation changes the way we think about the problem.\n\nA puzzle that appears to involve filling numbers into boxes can instead become\n\n$$\nAz=b,\n\\qquad\nz\\in\\{0,1\\}^{729},\n$$\n\nand suddenly concepts from linear algebra, discrete optimization, graph theory, and algorithms all become relevant.\n\nSometimes the fun part of applied mathematics is simply looking at something familiar and asking:\n\n> **What mathematical object is this, really?**"
     },
     {
+      "id": "3d160db438199009",
+      "source": "src/content/extras/barcodingDetails.md",
+      "sourceType": "extra",
+      "title": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "section": "Project purpose and short answer",
+      "url": "/projects",
+      "content": "This exploratory longitudinal project investigates whether baseline sub-retinal-pigment-epithelium (sub-RPE) en face OCT texture heterogeneity outside established persistent hypertransmission defects (HTDs) is associated with later visual-function decline in early atrophic age-related macular degeneration (AMD). Greater high-local-contrast texture was associated with faster subsequent decline across multiple visual outcomes, independent of measured HTD burden. The work does not yet establish a clinically validated biomarker. Repository: [JonathanMa03/barcoding-amd](https://github.com/JonathanMa03/barcoding-amd)."
+    },
+    {
+      "id": "e475d48c177c0fbf",
+      "source": "src/content/extras/barcodingDetails.md",
+      "sourceType": "extra",
+      "title": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "section": "Study cohort and follow-up",
+      "url": "/projects",
+      "content": "The prospective study included 82 eyes from 82 patients with early atrophic AMD and at least two completed visits. Mean age was 76.7 years with a standard deviation of 7.2, and 36 eyes, or 44 percent, had fundus-autofluorescence-derived geographic atrophy. Baseline mean values were 78.2 BCVA letters, 65.7 LLVA letters, 57.9 Moorfields Acuity Test letters, and 0.25 logRAD. Follow-up counts were 71 eyes at 12 months, 51 at 18 months, and 31 at 24 months."
+    },
+    {
+      "id": "fedc24ccdb89cdc2",
+      "source": "src/content/extras/barcodingDetails.md",
+      "sourceType": "extra",
+      "title": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "section": "OCT imaging and HTD exclusion",
+      "url": "/projects",
+      "content": "Baseline 6-by-6-mm swept-source OCT structural en face images were generated from a slab 64 to 400 micrometers beneath Bruch's membrane. Candidate broad bright HTD regions were identified semi-automatically by manually placing a seed and applying region growing with boundary-contrast criteria. Regions with maximum Feret diameter of at least 250 micrometers were measured and excluded from texture-heterogeneity quantification so the analysis targeted signal variation outside established persistent HTD."
+    },
+    {
+      "id": "3f9bed9a607a85c7",
+      "source": "src/content/extras/barcodingDetails.md",
+      "sourceType": "extra",
+      "title": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "section": "Texture-feature pipeline",
+      "url": "/projects",
+      "content": "Images were percentile normalized, then multiscale difference-of-Gaussian filtering identified locally bright and dark cores within a central 4-mm-diameter circle. Seven features were calculated: gray-level co-occurrence matrix (GLCM) contrast, entropy, and correlation; high-local-contrast area fraction; bright-core and dark-core area fractions; and spatial organization of the cores measured through GLCM correlation. These features quantify complementary aspects of signal variation rather than treating all bright texture as established HTD."
+    },
+    {
+      "id": "9a39da88ec2c4043",
+      "source": "src/content/extras/barcodingDetails.md",
+      "sourceType": "extra",
+      "title": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "section": "Visual-function outcomes",
+      "url": "/projects",
+      "content": "Visual function was measured every six months through the 24-month visit. Outcomes included best-corrected visual acuity (BCVA), low-luminance visual acuity (LLVA), Moorfields Acuity Test (MAT), and Radner reading acuity in logRAD units. Higher letter scores indicate better performance for BCVA, LLVA, and MAT, whereas increasing logRAD indicates worsening reading acuity."
+    },
+    {
+      "id": "769949a0f40243a8",
+      "source": "src/content/extras/barcodingDetails.md",
+      "sourceType": "extra",
+      "title": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "section": "Statistical analysis",
+      "url": "/projects",
+      "content": "Linear mixed models with random intercepts and slopes estimated the association between each baseline texture feature and annual functional change. Models adjusted for age, gender, race, closest incomplete-RPE-and-outer-retinal-atrophy (iRORA)-to-fovea distance, fundus-autofluorescence geographic-atrophy focality, excluded baseline HTD area within the 4-mm circle, and the interaction between HTD area and time. Multiple-testing control used Benjamini-Hochberg adjustment."
+    },
+    {
+      "id": "eb0706a7840b9bae",
+      "source": "src/content/extras/barcodingDetails.md",
+      "sourceType": "extra",
+      "title": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "section": "Main longitudinal result",
+      "url": "/projects",
+      "content": "Each standard-deviation increase in high-local-contrast fraction, corresponding to 9.2 percentage points, was associated with faster decline in all four outcomes: BCVA declined by 2.2 letters per year with a 95 percent confidence interval from -3.8 to -0.6; MAT declined by 2.9 letters per year with an interval from -4.0 to -1.8; LLVA declined by 1.7 letters per year with an interval from -2.9 to -0.4; and logRAD worsened by 0.06 per year with an interval from 0.02 to 0.10. Reported p-values were 0.02, below 0.001 after adjustment, 0.03, and 0.008, respectively."
+    },
+    {
+      "id": "264c6248b8e51ec6",
+      "source": "src/content/extras/barcodingDetails.md",
+      "sourceType": "extra",
+      "title": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "section": "Other texture findings",
+      "url": "/projects",
+      "content": "Higher bright-core and dark-core fractions produced similar longitudinal patterns. For MAT, the reported annual changes were -2.9 and -2.7 letters, both with p-values below 0.001. For logRAD, they were +0.06 and +0.05 per year, both with p-values of 0.01. Associations were also reported for LLVA and BCVA, although the bright-core BCVA result was weaker at p=0.07 while the dark-core BCVA result had p=0.02. GLCM-derived features showed comparatively weak associations."
+    },
+    {
+      "id": "ab4530a79f98f63a",
+      "source": "src/content/extras/barcodingDetails.md",
+      "sourceType": "extra",
+      "title": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "section": "Cross-sectional result and interpretation",
+      "url": "/projects",
+      "content": "No significant association was found in the baseline cross-sectional texture-function analysis. The signal emerged in subsequent rates of change rather than baseline visual-function differences. Spatial variability in sub-RPE OCT signal may reflect patchy RPE thinning, drusen, pigment heterogeneity, or related structural abnormalities and may provide information beyond established HTD burden when identifying eyes at risk of acuity loss."
+    },
+    {
+      "id": "a9426f540fe07378",
+      "source": "src/content/extras/barcodingDetails.md",
+      "sourceType": "extra",
+      "title": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "section": "Repository software and related detector work",
+      "url": "/projects",
+      "content": "The repository also contains an interpretable research pipeline for locating and quantifying early atrophy and barcoding patterns in retinal OCT B-scans. It loads HEYEX E2E volumes or PNG/JSON inputs, preprocesses and aligns scans, produces column-level normal, early-atrophy, or barcoding labels, exports interval measurements and overlays, supports manual annotation, and records JSON evidence and experiment history. The selected exploratory detector uses contextual features with Gabor-texture and near-depth evidence. These B-scan detector experiments are related to, but not identical to, the en face texture analysis described in the abstract."
+    },
+    {
+      "id": "db0cb95789305f13",
+      "source": "src/content/extras/barcodingDetails.md",
+      "sourceType": "extra",
+      "title": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "section": "Limitations and next steps",
+      "url": "/projects",
+      "content": "The findings are exploratory, the sample contains 82 eyes, and follow-up availability declines through 24 months. Association does not establish that texture heterogeneity causes visual decline or that it is ready for clinical decision-making. Planned work includes studying perilesional texture-structure relationships, developing a composite heterogeneity score, testing measurement robustness, and validating external generalizability. The repository likewise identifies its detector as exploratory research software rather than a clinically validated diagnostic system."
+    },
+    {
+      "id": "cae362322cfdd9bd",
+      "source": "src/content/extras/barcodingDetails.md",
+      "sourceType": "extra",
+      "title": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "section": "Careful language for Tofu",
+      "url": "/projects",
+      "content": "Tofu may say that greater sub-RPE texture heterogeneity was associated with faster subsequent decline in multiple visual functions after adjustment for measured covariates and HTD burden. Tofu should not say that barcoding or texture heterogeneity has been proven to cause atrophy, that the feature is an approved biomarker, that the pipeline is clinically validated, or that the reported associations have already generalized to an external cohort."
+    },
+    {
       "id": "eee47cac9fbad9d8",
       "source": "src/content/extras/certDetails.md",
       "sourceType": "extra",
@@ -1667,6 +1775,78 @@
       "section": "Responsible Conduct of Research for Engineers",
       "url": "/about",
       "content": "- Issuer: CITI Program\n- Curriculum: Responsible Conduct of Research for Engineers, Basic Course\n- Institution: Johns Hopkins University\n- Completed: August 27, 2025\n- Expiration: Not applicable\n- Record ID: 71718369\n- Certificate generated: August 27, 2026\n- [Verify the credential](https://www.citiprogram.org/verify/?wf20457c5-edbf-47b5-8dab-8a0b6af5b33f-71718369)"
+    },
+    {
+      "id": "7df9375c5844c595",
+      "source": "src/content/extras/conferenceDetails.md",
+      "sourceType": "extra",
+      "title": "Conference Presentations",
+      "section": "Conference overview",
+      "url": null,
+      "content": "Jonathan has presented or shared research associated with two academic conference events. His youth-obesity research was included in Rutgers University-Camden's 2025 Celebration of Undergraduate Research and Creative Activity (CURCA). His TronRL and retinal-OCT barcoding work were associated with Johns Hopkins Engineering's 2026 Connect to Campus event. These conference details are maintained as chatbot-only background information rather than displayed portfolio, CV, or resume content."
+    },
+    {
+      "id": "88d237858e7db67b",
+      "source": "src/content/extras/conferenceDetails.md",
+      "sourceType": "extra",
+      "title": "Conference Presentations",
+      "section": "2025 Rutgers-Camden CURCA",
+      "url": null,
+      "content": "- Event: Celebration of Undergraduate Research and Creative Activity (CURCA)\n- Institution: Rutgers University-Camden\n- Year: 2025\n- Project: Youth obesity and health disparities\n- Conference page: [2025 CURCA Project Abstracts](https://research.camden.rutgers.edu/spark/celebration-of-undergraduate-research-and-creative-activity-curca/2025-curca-project-abstracts/)"
+    },
+    {
+      "id": "aa7a0b648896080d",
+      "source": "src/content/extras/conferenceDetails.md",
+      "sourceType": "extra",
+      "title": "Conference Presentations",
+      "section": "CURCA youth-obesity abstract",
+      "url": null,
+      "content": "Adolescent obesity is a critical public-health issue that disproportionately affects marginalized communities through systemic differences in income, healthcare access, and education. The study examines how socioeconomic status, healthcare availability, racial and ethnic disparities, lifestyle behaviors, school environment, and educational attainment shape adolescent obesity and overall well-being. It uses the 2019 National Survey of Children's Health, the PRECEDE-PROCEED framework, and mixed-effects modeling to study individual and environmental influences on BMI classifications and health outcomes."
+    },
+    {
+      "id": "b7e69dd2878edb9a",
+      "source": "src/content/extras/conferenceDetails.md",
+      "sourceType": "extra",
+      "title": "Conference Presentations",
+      "section": "CURCA research questions and motivation",
+      "url": null,
+      "content": "The youth-obesity work asks how socioeconomic factors influence adolescent health disparities; how healthcare access affects mental and physical health across racial and ethnic groups; how diet and physical activity vary across demographic groups; and how school environments and educational attainment relate to adolescent health. The project also considers how COVID-19 disrupted healthcare, schooling, physical activity, and mental health. Its goal is to support evidence-based policies that reduce disparities, improve healthcare access, and strengthen school-based interventions."
+    },
+    {
+      "id": "8bfd8373944b8141",
+      "source": "src/content/extras/conferenceDetails.md",
+      "sourceType": "extra",
+      "title": "Conference Presentations",
+      "section": "2026 Johns Hopkins Connect to Campus",
+      "url": null,
+      "content": "- Event: Connect to Campus\n- Institution: Johns Hopkins University, Whiting School of Engineering\n- Year: 2026\n- Projects: TronRL and retinal-OCT barcoding\n- Conference page: [Connect to Campus 2026](https://engineering.jhu.edu/event/connect-to-campus-2026/)"
+    },
+    {
+      "id": "53af4c830dad15f8",
+      "source": "src/content/extras/conferenceDetails.md",
+      "sourceType": "extra",
+      "title": "Conference Presentations",
+      "section": "Connect to Campus TronRL abstract",
+      "url": null,
+      "content": "TronRL studies online reinforcement learning in a competitive, playable implementation of Tron. Human participants compete against a pretrained reinforcement-learning agent trained with aggressive and defensive scripted opponents. The central research question is how quickly an online reinforcement-learning agent can adapt to abrupt changes in a human opponent's strategy without catastrophically forgetting behaviors learned previously. The project connects interactive gameplay, nonstationary opponents, continual adaptation, and catastrophic-forgetting evaluation."
+    },
+    {
+      "id": "de20f2658aeb9ade",
+      "source": "src/content/extras/conferenceDetails.md",
+      "sourceType": "extra",
+      "title": "Conference Presentations",
+      "section": "Connect to Campus retinal barcoding abstract",
+      "url": null,
+      "content": "The retinal project investigates a barcoding pattern that clinicians observe in OCT B-scans before hypertransmission and atrophic lesions. The work builds a pipeline that processes retinal volume scans, detects barcoding with a self-tuning nnU-Net, and quantifies the phenomenon statistically. It then evaluates possible clinical significance by comparing predictions of atrophic progression with and without barcoding as a feature. The research combines medical-image segmentation, quantitative imaging biomarkers, and progression-risk modeling."
+    },
+    {
+      "id": "7280d7aabc95cad4",
+      "source": "src/content/extras/conferenceDetails.md",
+      "sourceType": "extra",
+      "title": "Conference Presentations",
+      "section": "Scope and careful interpretation",
+      "url": null,
+      "content": "The conference abstracts describe the motivation and intended analyses of the presented work. Tofu should distinguish these conference descriptions from later or more complete project results elsewhere in the knowledge base. The conference entries establish that the work was associated with the named events; they should not be used to invent a poster award, publication, presentation format, or clinical-validation claim that is not recorded here."
     },
     {
       "id": "4a8d966209673b66",
@@ -2119,22 +2299,22 @@
       "content": "- Status: Submitted\n- Type: Undergraduate honors thesis manuscript\n- [Repository](https://github.com/JonathanMa03/YouthObesity)"
     },
     {
-      "id": "069eb9e494d636ec",
+      "id": "2506ebcda1354d22",
       "source": "src/content/extras/cvDetails.md",
       "sourceType": "extra",
       "title": "Curriculum Vitae Details",
-      "section": "CA-RNN: Multivariate Probabilistic Forecasting under Distribution Shift",
+      "section": "Calibration-Aware Recurrent Neural Networks for Multivariate Probabilistic Forecasting under Distribution Shift",
       "url": "/resume",
-      "content": "- Status: Upcoming\n- Type: Master's thesis at Johns Hopkins University\n- [Repository](https://github.com/JonathanMa03/innovative-droBVAR)"
+      "content": "- Status: Completed in 2026\n- Type: Master of Science in Engineering thesis at Johns Hopkins University\n- [Repository](https://github.com/JonathanMa03/innovative-droBVAR)"
     },
     {
-      "id": "38ff666cd8b82974",
+      "id": "115e9278d77a6fe7",
       "source": "src/content/extras/cvDetails.md",
       "sourceType": "extra",
       "title": "Curriculum Vitae Details",
       "section": "Teaching Assistant — Introduction to Data Science",
       "url": "/resume",
-      "content": "- Institution: Johns Hopkins University\n- Dates: August 2026–December 2026\n- Coordinated and proctored biweekly paper quizzes with four other teaching\n  assistants across 240 students, including delegated grading, scanning, and\n  printer/scanner training.\n- Provided timely learning-management-system support through a technical setup\n  guide, Q&A thread, and student-concern log.\n- Developed Quizzr, a context-augmented generation system that produces\n  course-aligned quizzes, answer keys, and audits.\n- Delivered a guest lecture on Gaussian mixture models to the full class.\n- [Quizzr repository](https://github.com/JonathanMa03/quizzer)"
+      "content": "- Institution: Johns Hopkins University\n- Dates: August 2026–December 2026\n- Coordinated and proctored biweekly paper quizzes with four other teaching\n  assistants across 270 students, including delegated grading, scanning, and\n  printer/scanner training.\n- Led recitation sessions for the 270-student course using guided examples and\n  live debugging to reinforce Python data analysis and statistical learning.\n- Provided timely learning-management-system support through a technical setup\n  guide, Q&A thread, and student-concern log.\n- Coordinated and maintained an assignment-tracking database for online students\n  using Canvas LMS exports, Excel and Google Sheets validation workflows, and\n  Python/pandas reconciliation scripts to track submissions, extensions, grading\n  status, and unresolved records.\n- Developed Quizzr, a context-augmented generation system that produces\n  course-aligned quizzes, answer keys, and audits.\n- Delivered a guest lecture on Gaussian mixture models to the full class.\n- Hosted extended review office hours before major assessments, including\n  longer-form concept walkthroughs, notebook troubleshooting, and individual\n  and group support.\n- [Quizzr repository](https://github.com/JonathanMa03/quizzer)"
     },
     {
       "id": "f6d4a419c4ab2cb3",
@@ -2173,6 +2353,33 @@
       "content": "- Institution: Rutgers University–Camden\n- Dates: October 2022–May 2025\n- Helped organize more than 20 professional events, supported approximately\n  400% membership growth, and mentored the executive board.\n- Maintained records, schedules, meeting logs, and the organization's “Big Book\n  of SFA.”\n- Coordinated outreach and recruitment with students, faculty, alumni, and\n  industry professionals."
     },
     {
+      "id": "90534d387f9b5666",
+      "source": "src/content/extras/cvDetails.md",
+      "sourceType": "extra",
+      "title": "Curriculum Vitae Details",
+      "section": "Interpretable Gene Programs or Foundation Models?",
+      "url": "/resume",
+      "content": "- [Repository](https://github.com/JonathanMa03/gene-complexity)\n- Compared processed expression, sparse dictionary learning (SDL), and a frozen\n  scGPT encoder for classifying 8,506 human pancreatic single cells across ten\n  cell types with a common regularized multinomial logistic classifier.\n- Found held-out Macro-F1 values of 0.9939 for expression, 0.9810 for SDL, and\n  0.9624 for scGPT; SDL compressed 2,000 genes into 64 coordinates with about\n  11 active atoms per validation cell.\n- Ran nested donor-held-out evaluation with fold-specific preprocessing and\n  controlled initialization, obtaining mean Macro-F1 values of 0.9246 for\n  expression, 0.9215 for SDL, and 0.8823 for scGPT.\n- Showed that repeated SDL fits had stable classification performance but only\n  moderate atom agreement, separating predictive utility from biological\n  identifiability and limiting interpretation of individual gene programs.\n- Verified sparse-code accuracy with KKT and Gram-matrix diagnostics, documented\n  residual dictionary nonstationarity, and packaged frozen models, prediction\n  artifacts, provenance hashes, and cell-ID checks in a reproducible workflow."
+    },
+    {
+      "id": "8876a409fffbcec4",
+      "source": "src/content/extras/cvDetails.md",
+      "sourceType": "extra",
+      "title": "Curriculum Vitae Details",
+      "section": "TriAlign: Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "url": "/resume",
+      "content": "- [Repository](https://github.com/JonathanMa03/trialign)\n- Developed a local agent-assisted comparison system with concept-gated matching,\n  source checks, exact tools, judge/critic reconciliation, explicit abstention,\n  importance prediction, and visible unmatched-criterion accounting.\n- Froze 3,537 reviewed criteria from 100 trials and evaluated importance\n  prediction on 405 scored criteria from 15 model-held-out test trials.\n- Fine-tuned MPNet achieved 9.57-point trial-macro MAE versus 10.23 for TF-IDF\n  plus ridge, but the paired 95% interval of [-1.71, 0.54] left superiority\n  unresolved; clinical validity of the non-expert references was not established.\n- Generated and checked 88,425 cross-trial neighbor rows across five retrieval\n  baselines, while explicitly withholding retrieval-superiority claims because\n  no independently judged relevance benchmark was completed.\n- Demonstrated that a saved comparison changed from 11.20/100 to 76.89 when\n  unmatched criteria were ignored, exposing the sensitivity of aggregate scores\n  to matching, missing-evidence, and scope assumptions.\n- Packaged model weights, frozen predictions, evidence workbooks, manifests,\n  hashes, integrity checks, a local dashboard, and API-free reproduction commands;\n  clinical agreement and trial-wide score validity remain future validation work."
+    },
+    {
+      "id": "cbf1717fcc7a8179",
+      "source": "src/content/extras/cvDetails.md",
+      "sourceType": "extra",
+      "title": "Curriculum Vitae Details",
+      "section": "Digital Professor: Course-Aware Adaptive Tutoring and Assessment",
+      "url": "/resume",
+      "content": "- [Repository](https://github.com/digital-professor-lab/digital-professor)\n- Co-developed a working tutoring system that grounds questions and hints in\n  instructor-assigned materials while retaining document, page, and line\n  provenance for review.\n- Integrated the initial application and developed typed and handwritten input,\n  transcription confirmation, linked Student Evidence, adaptive assessment, and\n  shared class-activity workflows.\n- Built adaptive practice with multiple question formats, repeated attempts, and\n  difficulty selection based on score, response time, student rating, topic\n  coverage, and available source support.\n- Implemented professor-mode links and QR codes, anonymous participant IDs,\n  rejoin behavior, attendance, and equally weighted topic summaries.\n- Demonstrated six units and 32 concepts in Calculus I and evaluated an optional\n  passage-support checker that correctly classified 25 of 28 examples while\n  accepting no unsuitable passages.\n- Added source-linked diagnostics, automated tests, local reproduction, and\n  optional avatar delivery while documenting that learning gains and live\n  classroom effectiveness remain unmeasured."
+    },
+    {
       "id": "4409834783e66d7e",
       "source": "src/content/extras/cvDetails.md",
       "sourceType": "extra",
@@ -2182,13 +2389,13 @@
       "content": "- [Repository](https://github.com/JonathanMa03/diffusion-topic-evaluation)\n- Built a PubMed ingestion and preprocessing pipeline with transformer\n  embeddings, metadata handling, and SQLite storage.\n- Applied HDBSCAN within time periods and temporal alignment to construct topic\n  lineages, then measured semantic drift using PCA, cosine similarity, and\n  movement norms.\n- Developed PyTorch diffusion forecasting and Plotly/Matplotlib visualizations."
     },
     {
-      "id": "e57ea7a9fbdac2aa",
+      "id": "1aa48df10d9dd39b",
       "source": "src/content/extras/cvDetails.md",
       "sourceType": "extra",
       "title": "Curriculum Vitae Details",
       "section": "CA-RNN Master's Thesis",
       "url": "/resume",
-      "content": "- [Repository](https://github.com/JonathanMa03/innovative-droBVAR)\n- Developed calibration-aware recurrent neural networks trained with joint\n  negative log-likelihood, projected probability-integral-transform penalties,\n  and temporal PIT moment penalties.\n- Implemented frequentist and variational-Bayesian models with full-covariance\n  Gaussian forecasts and documented theoretical limitations.\n- Benchmarked RNN, bidirectional RNN, CA-RNN, and CA-BRNN models against\n  historical, VAR, and VAR-GARCH baselines across simulated data-generating\n  processes and distribution shifts.\n- Packaged the work as a PyTorch library with chronological splits,\n  deterministic seeds, checkpoints, experiment logs, resumable runs, and tests.\n- Used a frozen confirmatory protocol, SHA-256 checks, moving-block bootstrap,\n  CSV/NPZ artifacts, and negative-result reporting to support reproducibility."
+      "content": "- [Repository](https://github.com/JonathanMa03/innovative-droBVAR)\n- Developed a one-step multivariate recurrent Gaussian forecaster that combines\n  negative log likelihood with differentiable projected-PIT and chronological\n  lagged PIT-moment penalties.\n- Implemented frequentist and variational-Bayesian counterparts with\n  history-dependent full-covariance Gaussian forecast heads.\n- Proved that finite PIT-grid agreement does not identify the forecast law and\n  that uniform marginal PITs with zero linear lag moments can still be dependent.\n- Designed calibration-weight sweeps, temporal ablations, paired multi-seed\n  financial experiments, a disjoint external panel, and replicated innovation-\n  scale shifts with moving-block bootstrap sensitivity analyses.\n- Found that heavier projected-PIT regularization often reduced its target\n  discrepancy while worsening proper scores; external financial evidence was\n  mixed, while CA-RNN improved every reported criterion at both controlled\n  innovation-scale increases.\n- Packaged the work as an installable PyTorch library with leakage-safe splits,\n  deterministic seeds, matched initialization, logs, tests, frozen artifacts,\n  SHA-256 checks, and explicit reporting of mixed and negative findings."
     },
     {
       "id": "63c5b1f958c1c23d",
@@ -2225,6 +2432,519 @@
       "section": "Research interests",
       "url": "/resume",
       "content": "- Robust and reliable artificial intelligence\n- Agentic systems and large-language-model reasoning\n- Bayesian inference and uncertainty quantification\n- Probabilistic forecasting and calibration\n- Stochastic generative modeling\n- Reinforcement learning and sequential decision-making\n- Medical image analysis and computational biostatistics\n- Causal inference"
+    },
+    {
+      "id": "5ebc9d3d0a3f5d2b",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Project purpose and short answer",
+      "url": "/projects",
+      "content": "Digital Professor is a completed course-aware tutoring and assessment prototype developed by Ovunc Eker, Jonathan Ma, Zixiang Song, and Yining Li with Entagile. It uses assigned course readings and a student's own work to decide which grounded question or hint should come next. Students can type, submit handwritten work, or explain their reasoning through an optional video avatar. Adaptive quizzes provide feedback and help instructors identify topics that may need another example. The project has development-test evidence, but student learning gains remain unmeasured."
+    },
+    {
+      "id": "6946fe0cf404750b",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Jonathan Ma's contributions",
+      "url": "/projects",
+      "content": "Jonathan integrated the initial application and developed student-input workflows, handwriting confirmation, adaptive assessment, and shared class activities. His work connected typed and uploaded student attempts to the tutoring workflow, required students to verify uncertain transcription before evaluation, implemented adaptive quiz behavior and instructor-facing activity summaries, and supported the end-to-end demonstration. The broader team divided course mapping, retrieval checks, tutoring decisions, and avatar integration across collaborators."
+    },
+    {
+      "id": "2fa59b2bb75c7a79",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Course grounding and provenance",
+      "url": "/projects",
+      "content": "An instructor supplies one syllabus plus lecture notes or an assigned textbook. CourseContext maps units, concepts, and prerequisites, while retrieved passages provide the actual rules and explanations. Each passage retains document version, page, and line-range provenance. Local keyword retrieval can emphasize the current concept and its prerequisites, and an optional semantic-search package retrieves similar meanings. A separate checker can determine whether a passage actually states the needed rule."
+    },
+    {
+      "id": "aa0b6dc0e2286d3d",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Student Evidence and tutoring decisions",
+      "url": "/projects",
+      "content": "Students can begin with text or equations and later attach handwritten work. With an image-capable model, the system stores the original image and asks the student to confirm its transcription, resolving ambiguities such as a 2 versus a 3 before evaluation. Confirmed work and links to earlier attempts form a Student Evidence record. The tutoring engine uses that evolving record to choose a conceptual question, targeted hint, error check, or intermediate reasoning prompt rather than simply supplying an answer."
+    },
+    {
+      "id": "f03983c53007bad5",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Mathematical answer checking",
+      "url": "/projects",
+      "content": "For supported derivative problems, the system can compute a derivative independently and compare it with the student's proposed result. For example, if a student differentiates the outer function in sin(x cubed) but omits the chain-rule factor, the comparison identifies a mismatch. The tutor can then ask the student to explain the inner derivative, helping distinguish a procedural slip from a conceptual misunderstanding. Course passages still determine the convention and explanation presented to the student."
+    },
+    {
+      "id": "31c72c639a96ea76",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Adaptive quiz behavior",
+      "url": "/projects",
+      "content": "The assessment system supports multiple-choice, true-or-false, and open-ended questions organized by concept. Students can make up to three attempts per question, with one final result recorded. After a response, the system combines score, response time, self-reported difficulty, topic coverage, and available questions to select a target difficulty and favor less-tested concepts. Unsupported syllabus topics are flagged rather than silently used. A quiz may end before 20 questions if no eligible items remain."
+    },
+    {
+      "id": "a1563e8a969a8ac7",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Open-response grading limits",
+      "url": "/projects",
+      "content": "The local default grader checks required terms and may reject a correct paraphrase. An optional model can compare a response against a scoring guide, but this does not eliminate ambiguity or guarantee fair grading. Transcription can lose a minus sign, and a well-sourced question can still be vague. Instructors should review representative generated questions, difficulty assignments, transcriptions, and feedback before classroom or high-stakes use."
+    },
+    {
+      "id": "ed8550f7a402c5f1",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Professor mode and class activities",
+      "url": "/projects",
+      "content": "An instructor can enable professor mode and share an activity through a link or QR code. Each browser receives an anonymous activity identifier, and students can rejoin. The instructor sees attendance and topic scores ordered from lowest upward. Each participant contributes one average per topic so students who answer more questions do not receive extra weight. A broader course summary includes quizzes in progress and treats a single correct answer as insufficient evidence of consistent performance."
+    },
+    {
+      "id": "ec100e63742e21d8",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Avatar and oral interaction",
+      "url": "/projects",
+      "content": "Optional Tavus integration supports spoken tutoring and quiz interaction through a video avatar. The design aims to give students practice explaining their thinking aloud and could support oral follow-up questions at scale. The avatar is a delivery interface rather than a human instructor, and the report treats its proposed communication and grading benefits as future goals rather than established outcomes. It requires a separate deployment connected to the tutoring server."
+    },
+    {
+      "id": "143080d56a814e59",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Calculus I course-map demonstration",
+      "url": "/projects",
+      "content": "In the Calculus I demonstration, the system organized the syllabus into six units and 32 concepts and logged at least 50 assumptions for possible review. This shows that the course-preparation pipeline can produce a structured map, not that the map is automatically correct. An instructor must still inspect uncertain assumptions, concept relationships, prerequisites, source coverage, and generated question banks."
+    },
+    {
+      "id": "5276ef6c8994e039",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Passage-support evaluation",
+      "url": "/projects",
+      "content": "The optional passage-support checker was evaluated on 28 labeled examples. It correctly decided whether a passage supported a rule in 25 cases, accepted no unsuitable passages, and missed three suitable passages. By comparison, rules alone made 18 correct decisions, accepted eight unsuitable passages, and missed two suitable passages. This development check supports the value of the checker for source gating, but it is small and does not measure tutoring accuracy or learning outcomes."
+    },
+    {
+      "id": "f58fa7ac3e81b4f9",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Activity test and reproducibility",
+      "url": "/projects",
+      "content": "An automated class-activity test simulated two participants joining, rejoining, and answering a question; both scores appeared in the topic average, while a separate activity remained empty. The repository provides a pinned revision, Python environment instructions, sample course PDFs, a keyword-only local mode, and pytest commands for repeating the activity check without an API key. Provider-backed question generation and the optional avatar require separate credentials and may incur usage costs."
+    },
+    {
+      "id": "b9c6b9aa7472c874",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Current integration gaps",
+      "url": "/projects",
+      "content": "The web quiz does not yet use earlier tutoring-chat messages when choosing questions. It records a suggested follow-up focus, but the tutor does not act on it automatically. The local demo opened a source passage correctly, while the optional search package returned a relative link that failed a validator expecting a complete address. These components need a common source-location format. Instructor-controlled enrollment, grade permissions, retention policies, concurrent-use cost, and wait time also remain unresolved."
+    },
+    {
+      "id": "798d12e55788786c",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Limitations and responsible interpretation",
+      "url": "/projects",
+      "content": "The project has not yet measured whether students learn more, retain knowledge longer, or explain reasoning more clearly. The passage test and automated activity test are development checks rather than classroom-effectiveness studies. A future pilot should use comparable pre- and post-tutoring questions, an unfamiliar unaided transfer problem, independent review of hint accuracy and answer leakage, verified enrollment, instructor-controlled grades, privacy rules, and simultaneous-use measurements. Testing another discipline would assess transfer beyond Calculus I."
+    },
+    {
+      "id": "0f0841afea9f06f6",
+      "source": "src/content/extras/digitalProfessorDetails.md",
+      "sourceType": "extra",
+      "title": "Digital Professor - Course-Aware Adaptive Tutoring and Assessment",
+      "section": "Team and repository",
+      "url": "/projects",
+      "content": "Ovunc Eker developed course mapping, document processing, instructor review, and question-to-concept linking. Jonathan Ma integrated the initial application and developed student input, handwriting confirmation, adaptive assessment, and class activities. Zixiang Song developed course search, passage-support checks, and tutoring-decision logic. Yining Li integrated Tavus, designed avatar options, and compared study tools. Repository: [digital-professor-lab/digital-professor](https://github.com/digital-professor-lab/digital-professor)."
+    },
+    {
+      "id": "943a83c82ddb845a",
+      "source": "src/content/extras/geneComplexityDetails.md",
+      "sourceType": "extra",
+      "title": "Interpretable Gene Programs or Foundation Models?",
+      "section": "Project question and short answer",
+      "url": "/projects",
+      "content": "Jonathan Ma and collaborators compared whether a sparse representation learned directly from pancreatic cells could classify cell type as well as a frozen single-cell foundation model. They evaluated processed gene expression, sparse dictionary learning (SDL), and a frozen scGPT encoder with the same family of regularized multinomial logistic classifiers. Expression performed best, SDL preserved most of that performance with substantial compression, and the evaluated scGPT representation ranked third. The project is available in the [gene-complexity repository](https://github.com/JonathanMa03/gene-complexity)."
+    },
+    {
+      "id": "eb8f099c785d27de",
+      "source": "src/content/extras/geneComplexityDetails.md",
+      "sourceType": "extra",
+      "title": "Interpretable Gene Programs or Foundation Models?",
+      "section": "Data and shared cohort",
+      "url": "/projects",
+      "content": "The study used the human subset of the Baron pancreas single-cell RNA-sequencing dataset. After removing four classes with fewer than 30 cells, the shared cohort contained 8,506 cells from four donors and ten cell types. Classical preprocessing normalized library size, applied a log transformation, and selected 2,000 high-variance genes using training data only. The scGPT comparison used a fixed custom checkpoint pretrained on 1.6 million sampled cells; 1,879 of the 2,000 panel genes mapped to its vocabulary."
+    },
+    {
+      "id": "603a4ff37bee9d5d",
+      "source": "src/content/extras/geneComplexityDetails.md",
+      "sourceType": "extra",
+      "title": "Interpretable Gene Programs or Foundation Models?",
+      "section": "Compared representations",
+      "url": "/projects",
+      "content": "The expression baseline used processed gene features directly. SDL learned 64 signed gene-pattern atoms and represented each cell with an L1-regularized sparse code. The frozen scGPT encoder produced 128-dimensional normalized CLS embeddings. Each representation received its own L2-regularized multinomial logistic classifier, with regularization tuned using validation data. This common downstream classifier made the accessible predictive information in each representation easier to compare, although the representations used different input transformations."
+    },
+    {
+      "id": "38bd6c8dcfe1067e",
+      "source": "src/content/extras/geneComplexityDetails.md",
+      "sourceType": "extra",
+      "title": "Interpretable Gene Programs or Foundation Models?",
+      "section": "Main held-out classification results",
+      "url": "/projects",
+      "content": "On 1,275 held-out cells from the shared donor pool, processed expression achieved Macro-F1 0.9939, accuracy 0.9945, balanced accuracy 0.9937, and log loss 0.0195. SDL achieved Macro-F1 0.9810, accuracy 0.9890, balanced accuracy 0.9779, and log loss 0.0370. The frozen scGPT representation achieved Macro-F1 0.9624, accuracy 0.9686, balanced accuracy 0.9556, and log loss 0.0965. These results favor expression for prediction in this cohort."
+    },
+    {
+      "id": "ae5dbdb063e4e6ab",
+      "source": "src/content/extras/geneComplexityDetails.md",
+      "sourceType": "extra",
+      "title": "Interpretable Gene Programs or Foundation Models?",
+      "section": "Compression result",
+      "url": "/projects",
+      "content": "SDL reduced the representation from 2,000 gene coordinates to 64 atom coefficients, a 31.25-fold dimensionality reduction. Validation cells used about 10.89 active atoms on average, or 17.02 percent of the dictionary. SDL therefore retained strong classification performance with a much smaller and sparse representation. Its clearest demonstrated advantage was compression, not higher predictive accuracy than expression."
+    },
+    {
+      "id": "b40f3c29f201ebb7",
+      "source": "src/content/extras/geneComplexityDetails.md",
+      "sourceType": "extra",
+      "title": "Interpretable Gene Programs or Foundation Models?",
+      "section": "Donor-held-out generalization",
+      "url": "/projects",
+      "content": "The retrospective nested evaluation held out each of four donors in turn and fit preprocessing, dictionaries, scaling, and classifier tuning only within the remaining donors. Mean donor Macro-F1 was 0.9246 for expression, 0.9215 for SDL, and 0.8823 for scGPT. Expression exceeded SDL for three donors, while SDL led for one. Variation across donors was much larger than the 0.0031 mean difference between expression and SDL, and four donors provide limited evidence about broader population performance."
+    },
+    {
+      "id": "bcad4e717efc5949",
+      "source": "src/content/extras/geneComplexityDetails.md",
+      "sourceType": "extra",
+      "title": "Interpretable Gene Programs or Foundation Models?",
+      "section": "Effect of classifier scaling",
+      "url": "/projects",
+      "content": "Standardizing the coordinates supplied to the classifier increased scGPT's mean donor-held-out Macro-F1 from 0.8440 to 0.8823, even though regularization was tuned separately in both conditions. SDL changed only from 0.9220 unscaled to 0.9215 standardized, and expression was already standardized during preprocessing. The result demonstrates that coordinate scaling changes the geometry of L2 regularization and can materially affect downstream comparisons of learned representations."
+    },
+    {
+      "id": "c3bb082f91c41590",
+      "source": "src/content/extras/geneComplexityDetails.md",
+      "sourceType": "extra",
+      "title": "Interpretable Gene Programs or Foundation Models?",
+      "section": "Predictive stability versus gene-program stability",
+      "url": "/projects",
+      "content": "Changing dictionary initialization produced small within-donor Macro-F1 standard deviations of 0.0008 to 0.0030, but the learned atoms were less stable. Across aligned fits, mean matched absolute cosine similarity was 0.606, top-20-gene Jaccard overlap was 0.344, and sign-aligned code correlation was 0.572. Similar classification scores therefore coexisted with substantial changes in which genes received the largest weights. Individual atoms should not be called reproducible biological programs without independent validation."
+    },
+    {
+      "id": "68ce3d5ebcc5ecab",
+      "source": "src/content/extras/geneComplexityDetails.md",
+      "sourceType": "extra",
+      "title": "Interpretable Gene Programs or Foundation Models?",
+      "section": "Numerical and optimization diagnostics",
+      "url": "/projects",
+      "content": "Across 48 donor-study dictionary fits, fixed-dictionary coding KKT residuals were at most 1.1e-6 and the smallest observed Gram eigenvalue was approximately 0.00488. These findings support accurate and conditionally unique sparse encodings. Projected dictionary-gradient norms remained between 1.90 and 4.06, however, and early stopping occurred after two to seven epochs. The coding subproblem was numerically accurate even though the jointly learned dictionaries retained measurable first-order residuals."
+    },
+    {
+      "id": "c3465c497c066665",
+      "source": "src/content/extras/geneComplexityDetails.md",
+      "sourceType": "extra",
+      "title": "Interpretable Gene Programs or Foundation Models?",
+      "section": "Reproducibility and research practice",
+      "url": "/projects",
+      "content": "The repository provides a workflow notebook, an installable Python package, resource-placement instructions, raw-count and split manifests, frozen scGPT embeddings, frozen downstream models, and saved prediction artifacts. Cell IDs and provenance hashes are checked, and the default reproduction profile reruns validation selection, model freezing, test scoring, and the donor study. Report results are computed from supplied inputs rather than copied from archived figures."
+    },
+    {
+      "id": "e07273eced7ffaa7",
+      "source": "src/content/extras/geneComplexityDetails.md",
+      "sourceType": "extra",
+      "title": "Interpretable Gene Programs or Foundation Models?",
+      "section": "Limitations and responsible interpretation",
+      "url": "/projects",
+      "content": "All four donors came from one study, rare cell types were excluded, and the original cell split included donors on both sides of the split. Earlier results informed the later donor-study representation settings. The scGPT result depends on a small custom checkpoint, missing panel genes, a different input transformation, and unaudited possible pretraining overlap. The study supports SDL as a compact predictive representation, but it does not show that SDL outperforms expression or that its atoms are validated biological programs."
+    },
+    {
+      "id": "3bba21a811c15b92",
+      "source": "src/content/extras/geneComplexityDetails.md",
+      "sourceType": "extra",
+      "title": "Interpretable Gene Programs or Foundation Models?",
+      "section": "Authors and repository",
+      "url": "/projects",
+      "content": "- Authors: Jonathan Ma, Sijia Zhu, Jiatong Gao, and Yunwei Chai\n- Course: EN.553.740 Machine Learning 1, Johns Hopkins University\n- Repository: [JonathanMa03/gene-complexity](https://github.com/JonathanMa03/gene-complexity)"
+    },
+    {
+      "id": "cc8216bfa64ad90e",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Thesis identity and short answer",
+      "url": "/projects",
+      "content": "Jonathan Ma's completed 2026 Johns Hopkins MSE thesis is titled **Calibration-Aware Recurrent Neural Networks for Multivariate Probabilistic Forecasting under Distribution Shift**. It develops CA-RNN, a one-step-ahead multivariate recurrent Gaussian forecaster that supplements negative log-likelihood training with differentiable penalties for distributional and temporal calibration. Dr. Luhao Zhang advised the thesis. The code and research artifacts are available in the [CA-RNN repository](https://github.com/JonathanMa03/innovative-droBVAR)."
+    },
+    {
+      "id": "5bd86c4a264315b4",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Research problem and motivation",
+      "url": "/projects",
+      "content": "Probabilistic forecasts should describe the full uncertainty around future outcomes, not only predict a mean. Likelihood-trained neural forecasters can fit historical data well while producing predictive distributions that are miscalibrated, especially after a distribution shift. The thesis asks whether calibration can be targeted directly during recurrent-model training, whether temporal dependence remains in probability integral transforms (PITs), and whether improvements in calibration diagnostics translate into better proper scores and out-of-distribution forecasts."
+    },
+    {
+      "id": "2228c1c6b594ffde",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Research questions",
+      "url": "/projects",
+      "content": "The thesis studies three main questions. First, how does the weight on a projected-PIT calibration penalty change calibration discrepancy and proper scoring rules? Second, after projected-PIT regularization is present, does a chronological lagged PIT-moment penalty add value? Third, how does CA-RNN compare with a likelihood-trained RNN on a disjoint external financial panel and under an isolated innovation-scale shift in a controlled autoregression? The study treats calibration diagnostics and proper scores as distinct outcomes rather than assuming that one guarantees the other."
+    },
+    {
+      "id": "3a97732c52a81001",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "CA-RNN model and objective",
+      "url": "/projects",
+      "content": "CA-RNN produces a history-dependent multivariate Gaussian forecast with a learned mean and full covariance matrix. Its training objective combines joint negative log likelihood, an established projected-PIT penalty, and a chronological lagged PIT-moment penalty. Random projections reduce the multivariate forecast to scalar directions, where PIT uniformity can be assessed on a finite grid. The temporal penalty measures lagged products of PITs centered at one half, targeting residual serial dependence while preserving chronological order. CA-RNN refers to the recurrent model trained with this combined calibration-aware objective."
+    },
+    {
+      "id": "e7dc005d106ffc19",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Frequentist and Bayesian implementations",
+      "url": "/projects",
+      "content": "The research implements frequentist RNN and CA-RNN models and variational Bayesian counterparts, BRNN and CA-BRNN. All use history-dependent full-covariance Gaussian forecast heads so model comparisons isolate the effect of calibration-aware training as much as possible. The Bayesian versions represent parameter uncertainty through variational inference, while the frequentist versions use point-estimated network weights. The thesis does not claim that the Bayesian variants universally outperform the frequentist ones."
+    },
+    {
+      "id": "d920f6b727879d4f",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Theoretical contributions",
+      "url": "/projects",
+      "content": "The thesis establishes several limits of finite calibration objectives. Distinct predictive distributions can agree at every point on a finite PIT evaluation grid, so a small grid discrepancy does not identify the correct forecast law. A constructed stationary dependent process has uniform PIT marginals and zero linear lag moments at every positive lag, showing that these diagnostics do not rule out all temporal dependence. The analysis also shows how smoothing and finite-batch variability contribute to expected calibration loss even under uniform PITs, and gives an example where better finite-grid agreement coexists with worse proper-score regret."
+    },
+    {
+      "id": "cd9c66f4c8dec54a",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Experimental design and data",
+      "url": "/projects",
+      "content": "Every experiment uses one-step-ahead forecasting and leakage-safe chronological splits. The empirical study includes a calibration-weight sweep, a fixed-budget temporal-penalty ablation, paired multi-seed comparisons on a development financial panel, a prespecified disjoint four-asset external panel, and replicated Gaussian autoregressions with controlled increases in innovation scale. Comparators include likelihood-trained RNNs and classical historical, VAR, and VAR-GARCH forecasts where appropriate. The design separates model development from external evaluation and includes moving-block bootstrap sensitivity analyses."
+    },
+    {
+      "id": "fe5d7cbadce26e55",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Evaluation and statistical inference",
+      "url": "/projects",
+      "content": "The thesis evaluates projected-PIT discrepancy, absolute coverage error, interval score, Energy Score, and point-prediction error such as RMSE or MSE. Calibration metrics diagnose particular aspects of a predictive distribution; proper scores evaluate the quality of the distribution as a whole. Paired seeds, frozen artifacts, prespecified comparisons, and moving-block bootstrap intervals are used to characterize uncertainty. The interpretation emphasizes effect estimates and intervals rather than treating every lower point estimate as decisive evidence."
+    },
+    {
+      "id": "a78827cb587c08e8",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Finding: calibration-weight tradeoff",
+      "url": "/projects",
+      "content": "Increasing the projected-PIT penalty weight reduced projected-PIT discrepancy over much of the development sweep, but it also worsened proper scores. This is a central result: directly optimizing a finite calibration diagnostic can improve that diagnostic without improving, and sometimes while degrading, the overall predictive distribution. The finding supports the thesis's theoretical warning that finite-grid calibration agreement and proper-score quality are not interchangeable."
+    },
+    {
+      "id": "88ad1733e4329f91",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Finding: temporal calibration penalty",
+      "url": "/projects",
+      "content": "In the development-panel ablation, adding the chronological lagged PIT-moment penalty after projected-PIT regularization lowered interval score and absolute coverage error. This suggests that explicitly targeting temporal PIT structure can improve selected development diagnostics beyond the projected marginal-calibration penalty alone. The result is scoped to the evaluated design and is not presented as proof that the lagged penalty detects or removes every form of serial dependence."
+    },
+    {
+      "id": "c36a459878649490",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Finding: financial panels and external evaluation",
+      "url": "/projects",
+      "content": "CA-RNN produced lower projected-PIT point estimates than the likelihood-trained RNN on both financial panels. On the prespecified external panel, however, the projected-PIT difference between CA-RNN and RNN was unresolved, while the Energy Score interval favored RNN. Supplementary sensitivity intervals included zero for projected-PIT differences on both panels and favored RNN for MSE and Energy Score. Therefore, the thesis does not claim blanket superiority on financial data: the evidence shows improved calibration point estimates alongside unresolved calibration uncertainty and worse proper-score evidence externally."
+    },
+    {
+      "id": "2ca638878e4dd6a4",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Finding: controlled innovation-scale shifts",
+      "url": "/projects",
+      "content": "In replicated Gaussian autoregression experiments, the innovation scale was increased while the underlying mechanism remained controlled. CA-RNN performed better than RNN on all reported evaluation criteria at both tested scale increases. This is the clearest favorable distribution-shift result in the thesis, but it applies to the controlled innovation-scale interventions studied and should not be generalized to every kind of distribution shift."
+    },
+    {
+      "id": "8f57ac2dc25afc5b",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Overall conclusion and research takeaway",
+      "url": "/projects",
+      "content": "The thesis shows that calibration-aware training can materially change forecast behavior, but its benefits are criterion- and setting-dependent. Calibration diagnostics may improve while a proper score worsens, and a lower point estimate may remain statistically unresolved. CA-RNN was strongest under the controlled scale shifts, while the external financial evaluation provided mixed evidence. The broader contribution is a careful framework for developing, stress-testing, and interpreting calibration-aware neural forecasts without equating a single diagnostic with distributional correctness."
+    },
+    {
+      "id": "522e22ab6016356c",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Limitations and responsible interpretation",
+      "url": "/projects",
+      "content": "The projected-PIT objective uses finitely many projections, grid points, and samples, so it cannot certify the full multivariate predictive law. The lagged moment penalty targets selected linear moments and cannot eliminate all forms of temporal dependence. Financial panels are limited empirical environments, and the controlled autoregression isolates only one shift mechanism. Results depend on the evaluated architectures, budgets, horizons, and metrics. Tofu should describe the external financial result as mixed or unresolved, never as proof that CA-RNN universally beats RNN, Bayesian models, or classical forecasts."
+    },
+    {
+      "id": "74e9276bd789abaf",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Reproducibility and research engineering",
+      "url": "/projects",
+      "content": "The project is organized as an installable PyTorch research package with leakage-safe chronological data splits, deterministic seeds, matched initialization for controlled comparisons, validation-based checkpointing, resumable runs, automated tests, and structured experiment logs. Confirmatory work uses frozen protocols and artifacts, CSV and NPZ outputs, SHA-256 integrity checks, and scripts that regenerate reported results. The manuscript preserves negative and mixed findings rather than selecting only favorable metrics, supporting transparent and reproducible research practice."
+    },
+    {
+      "id": "9e78927a7c46da76",
+      "source": "src/content/extras/thesisDetails.md",
+      "sourceType": "extra",
+      "title": "CA-RNN Master's Thesis Details",
+      "section": "Repository, degree, and advisor",
+      "url": "/projects",
+      "content": "- Thesis: **Calibration-Aware Recurrent Neural Networks for Multivariate Probabilistic Forecasting under Distribution Shift**\n- Author: Jonathan Ma\n- Degree: Master of Science in Engineering in Applied Mathematics and Statistics, Johns Hopkins University\n- Completion: December 2026\n- Advisor: Dr. Luhao Zhang\n- Repository: [JonathanMa03/innovative-droBVAR](https://github.com/JonathanMa03/innovative-droBVAR)"
+    },
+    {
+      "id": "3f160443ef3302ed",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Project purpose and short answer",
+      "url": "/projects",
+      "content": "TriAlign is Jonathan Ma and Jiatong Gao's completed local agent-assisted prototype for comparing two clinical trials' extracted eligibility criteria. It retrieves possible counterparts, checks source quality, assesses requirement agreement, predicts criterion importance, retains unmatched requirements, and exposes how each criterion affects an aggregate score. It operates on extracted criteria and does not perform raw-protocol extraction. The project is available in the [TriAlign repository](https://github.com/JonathanMa03/trialign)."
+    },
+    {
+      "id": "69753aee0d2a1817",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Frozen corpus and partitions",
+      "url": "/projects",
+      "content": "The frozen corpus contains 3,537 reviewed criteria across 100 trials. It preserves source text, parent statements, inclusion or exclusion roles, clinical entities, numeric fields, and context. Family-aware development exposure informed partitions: 68 training trials with 2,665 records, 15 validation trials with 379 records, 15 test trials with 451 records, and two quarantined trials with unresolved linked-study identities. Of the test records, 405 had frozen numerical importance targets and 46 were deferred before scoring."
+    },
+    {
+      "id": "fc0f7b4d979db425",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Agent-assisted comparison workflow",
+      "url": "/projects",
+      "content": "TriAlign uses lexical and dense retrieval to propose criterion counterparts, followed by a clinical-concept gate and one-to-one assignment. Source checks inspect role, fragments, missing context, and conflicting qualifiers. Supported numeric or logical cases use exact comparison tools. Context-dependent cases use a structured judge proposal, a blind second assessment given the same sources, and critic reconciliation. Proposals require valid evidence, critic acceptance, and score disagreement no greater than 0.15; otherwise the system escalates or abstains."
+    },
+    {
+      "id": "a08a7c1610d548fb",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Importance model",
+      "url": "/projects",
+      "content": "Criterion importance represents how much removing a requirement would change the intended population, treatment suitability, or safety requirements. A fine-tuned MPNet model encodes structured and source fields, trial title, and governing context. Its 768-dimensional representation feeds layer normalization, a 128-unit GELU and dropout hidden layer, and a sigmoid output. The encoder and prediction head are fine-tuned together. Inputs use overlapping windows so long contexts are retained rather than silently truncated."
+    },
+    {
+      "id": "33a411cecee0140a",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Held-out importance results",
+      "url": "/projects",
+      "content": "On 405 scored criteria from 15 model-held-out trials, fine-tuned MPNet achieved 9.57-point trial-macro MAE, 9.75 pooled MAE, 13.28 RMSE, 0.532 mean within-trial Spearman correlation, and 62.2 percent of predictions within ten points. TF-IDF plus ridge achieved 10.23 trial-macro MAE, 10.16 pooled MAE, 13.24 RMSE, 0.467 correlation, and 57.3 percent within ten points. Fine-tuned MPNet improved the primary point estimate but not RMSE."
+    },
+    {
+      "id": "a83d777074b9fd40",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Statistical interpretation of the model comparison",
+      "url": "/projects",
+      "content": "Fine-tuned MPNet's trial-macro MAE was 0.66 points lower than TF-IDF plus ridge, a 6.4 percent relative reduction. The paired whole-trial bootstrap 95 percent interval was [-1.71, 0.54], so superiority over TF-IDF was not established. Unadjusted intervals favored fine-tuned MPNet over the training-mean constant and frozen MPNet plus ridge. These findings concern fixed models and human-approved non-expert references from only 15 test trials; they do not establish expert clinical validity."
+    },
+    {
+      "id": "3c9afa27ff229c7d",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Retrieval baselines and what was not validated",
+      "url": "/projects",
+      "content": "TF-IDF, MPNet, BioLORD, BM25, and BioBERT each generated five distinct cross-trial neighbors for all 3,537 criteria, producing 88,425 saved rows. Checks confirmed complete coverage, finite scores, absence of self or same-trial matches, and repeated-run consistency for the repeated methods. No independently judged retrieval benchmark was completed, so the report makes no Precision@5, recall, nDCG, or retrieval-superiority claim. Runtime and repeatability demonstrate implementation behavior, not clinical relevance."
+    },
+    {
+      "id": "ec4e20c827670846",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Trial-wide scoring and unmatched criteria",
+      "url": "/projects",
+      "content": "Importance weights are normalized within each trial, and each trial contributes half of the total score. Matched criteria receive assessed agreement; unverified unmatched criteria retain their importance budget and default to zero agreement. Evidence-linked contribution bars reconcile exactly to the score. The calculation is symmetric and descriptive. Its clinical thresholds, directional meaning, importance anchors, unmatched penalty, and agreement magnitudes have not been clinically calibrated."
+    },
+    {
+      "id": "9c141bd106a6157f",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Saved comparison and accounting sensitivity",
+      "url": "/projects",
+      "content": "The saved demonstration compared two trials with 67 and 136 extracted records. Twelve pairs were assigned and 179 records remained unverified and unmatched. The normalized score was 11.20 out of 100: unmatched criteria accounted for 85.43 loss points and matched-rule disagreement for 3.37 points. Ignoring unmatched records and renormalizing produced 76.89, while equal criterion weights produced 10.19. The conditional unresolved-assumption range was [10.60, 97.24], exposing extreme sensitivity to matching and missing-evidence assumptions."
+    },
+    {
+      "id": "3b724f441cbf0548",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Useful behavior and observed failures",
+      "url": "/projects",
+      "content": "The system identified threshold and timing differences in a bilirubin comparison and abstained when a pregnancy-test fragment lacked enough governing context. Important failures remained: related NSCLC diagnosis criteria were left unmatched, an ECOG rule was paired across different trial stages, and repeated pregnancy, lactation, and surgery rules exposed parent-text and scope problems. Eleven accepted proposals in the demonstration are pipeline dispositions, not eleven clinically proven predictions."
+    },
+    {
+      "id": "a68edc787924a93e",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Dashboard and explainability",
+      "url": "/projects",
+      "content": "The local dashboard supports saved-corpus selection, exact trial search, compatible uploads, provider settings, progress, cancellation, and run-local review. Results include a trial-grouped criterion graph, additive contribution bars, cumulative criterion paths, matched and unmatched tables, source evidence, and editable saved comparisons. Workbooks export readable evidence, while saved runs preserve settings, usage, timing, and ordered traces. Graph spacing has no clinical-distance meaning, and the contribution bars are only Shapley-style rather than formal Shapley estimates."
+    },
+    {
+      "id": "4778f9cfd16e5cde",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Reproducibility and research practice",
+      "url": "/projects",
+      "content": "The submission includes source data, model weights, all held-out predictions, 46 deferred targets, validation cases, all demonstration assessments, 179 unmatched records, five retrieval-neighbor files, and summary metrics. A manifest records file hashes, and a checksummed approval record binds human confirmation to the exact workbooks. Standalone commands verify integrity, regenerate predictions and metrics, reproduce bootstrap intervals, and reconstruct the saved score without API calls. Fresh contextual comparisons require the user's own model-provider access."
+    },
+    {
+      "id": "35b40f5c2c923c3e",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Limitations and responsible interpretation",
+      "url": "/projects",
+      "content": "The importance references were human approved but non-expert, without independent clinical adjudication or inter-rater reliability. Repeated clinical language can cross family-aware partitions, and missing targets may make the scored subset easier. Atomic extraction can detach timing or exceptions, matching can reject synonyms, and unmatched assumptions can dominate the score. Clinical retrieval relevance, agreement accuracy, importance calibration, population restrictiveness, and the whole-trial score remain unvalidated. TriAlign should be described as an explainable research prototype, not a clinically validated decision system."
+    },
+    {
+      "id": "302fc890121b6cd0",
+      "source": "src/content/extras/trialignDetails.md",
+      "sourceType": "extra",
+      "title": "TriAlign - Beyond Textual Similarity in Clinical Trial Eligibility Matching",
+      "section": "Contributions and repository",
+      "url": "/projects",
+      "content": "Jonathan Ma contributed Modern AutoCrit extraction and corpus review, source and annotation workflows, agent orchestration, exact tools, evidence review, importance training and held-out evaluation, normalized scoring, the dashboard, visual explanations, and human review. Jiatong Gao contributed the TF-IDF, MPNet, and BioLORD retrieval baselines, shared ranking format, full-corpus baseline runs, repeatability checks, scoring controls, and evaluation feedback. Repository: [JonathanMa03/trialign](https://github.com/JonathanMa03/trialign)."
     },
     {
       "id": "0a19f6353197429a",
@@ -2335,76 +3055,85 @@
       "content": "Level: Graduate\nInstitution: Johns Hopkins University\nDegree: M.S.E. Applied Mathematics and Statistics, Whiting School of Engineering\nRelationships:\n  - Role: Thesis advisor\n    Name: Dr. Luhao Zhang\n    Href: https://luhao-zhang.github.io/\n  - Role: Mentor\n    Name: Dr. Yanxun Xu\n    Href: https://www.ams.jhu.edu/~yxu70/"
     },
     {
-      "id": "977f931d07bd50c4",
+      "id": "1f0977c65fc5b313",
       "source": "src/data/experience.js",
       "sourceType": "structured-data",
       "title": "Experience",
       "section": "Affiliate Researcher",
       "url": null,
-      "content": "Role: Affiliate Researcher\nOrganization: Sharon Eccles Steele Center for Translational Medicine, University of Utah\nPeriod: Jun 2026 – Aug 2026\nTags:\nResearch\nBullets:\nDeveloped computational pipelines to detect and quantify hypertransmission ('barcoding') in retinal OCT images for age-related macular degeneration (AMD), integrating Heidelberg Eye Explorer (HEYEX) segmentations and logistic-regression weighting to construct interpretable imaging biomarkers., Designed classical computer vision and deep learning methods—including ResNet50 transfer learning, Grad-CAM explainability, and robustness analyses—to localize hypertransmission and early atrophy across more than 36,900 OCT B-scans, achieving approximately 93% classification accuracy., Collaborated with ophthalmologists, clinicians, and biostatisticians to develop annotation software, HIPAA-compliant imaging workflows, and progression-risk models. The resulting methodology is currently being incorporated into an ongoing clinical study investigating OCT biomarkers for AMD progression."
+      "content": "Role: Affiliate Researcher\nOrganization: Sharon Eccles Steele Center for Translational Medicine, University of Utah\nPeriod: Jun 2026 — Present\nTags:\nResearch\nBullets:\nDeveloped computational pipelines to detect and quantify hypertransmission ('barcoding') in retinal OCT images for age-related macular degeneration (AMD), integrating Heidelberg Eye Explorer (HEYEX) segmentations and logistic-regression weighting to construct interpretable imaging biomarkers., Designed and evaluated classical computer vision and deep learning methods—including ResNet50 transfer learning, bounding-box localization, and Grad-CAM explainability—across more than 24,000 OCT B-scans, achieving approximately 93% held-out classification accuracy after layer-wise fine-tuning., Performed ROI perturbation, bootstrap validation, and segmentation-reliability analyses to test whether imaging features remained stable under realistic preprocessing and annotation changes., Collaborated with ophthalmologists, clinicians, and biostatisticians to develop manual annotation software, HIPAA-compliant imaging workflows, and clinically interpretable progression-risk models., Extended the work to a longitudinal study of 82 eyes, where greater sub-RPE local-contrast heterogeneity outside established hypertransmission defects was associated with faster decline across multiple visual-function measures; the findings remain exploratory and require external validation."
     },
     {
-      "id": "942f79fe2f355861",
+      "id": "c2dc2a2b79d8124d",
       "source": "src/data/experience.js",
       "sourceType": "structured-data",
       "title": "Experience",
       "section": "Teaching Assistant, Introduction to Data Science",
       "url": null,
-      "content": "Role: Teaching Assistant, Introduction to Data Science\nOrganization: Johns Hopkins University\nPeriod: Aug 2026 — Dec 2026\nTags:\nLeadership, Academic\nBullets:\n  - Coordinated and proctored biweekly paper quizzes with four other teaching assistants for 240 students, delegating grading and scanning responsibilities and documenting printer and scanner workflows for the teaching team.\n  - Supported students through the learning management system by publishing a technical setup guide, starting a dedicated Q&A thread, and logging concerns for timely instructional follow-up.\n  - Prefix: Developed \n    Link Label: Quizzr\n    Href: https://github.com/JonathanMa03/quizzer\n    Suffix: , a context-augmented generation system that produces course-aligned quizzes, answer keys, and audits for assessment development and quality assurance.\n  - Delivered a guest lecture on Gaussian Mixture Models to the full class, covering their probabilistic formulation, intuition, and use in model-based clustering."
+      "content": "Role: Teaching Assistant, Introduction to Data Science\nOrganization: Johns Hopkins University\nPeriod: Aug 2026 — Dec 2026\nTags:\nLeadership, Academic\nBullets:\n  - Coordinated and proctored biweekly paper quizzes with four other teaching assistants for a class of 270 students, delegating grading and scanning responsibilities and documenting printer and scanner workflows for the teaching team.\n  - Led recitation sessions for the 270-student course, reinforcing Python-based data analysis, statistical learning concepts, and practical problem-solving through guided examples and live debugging.\n  - Supported students through the learning management system by publishing a technical setup guide, starting a dedicated Q&A thread, and logging concerns for timely instructional follow-up.\n  - Coordinated and maintained an assignment-tracking database for online students using Canvas LMS exports, Excel and Google Sheets validation workflows, and Python/pandas reconciliation scripts to monitor submissions, extensions, grading status, and unresolved records.\n  - Prefix: Developed \n    Link Label: Quizzr\n    Href: https://github.com/JonathanMa03/quizzer\n    Suffix: , a context-augmented generation system that produces course-aligned quizzes, answer keys, and audits for assessment development and quality assurance.\n  - Delivered a guest lecture on Gaussian Mixture Models to the full class, covering their probabilistic formulation, intuition, and use in model-based clustering.\n  - Hosted extended review office hours before major assessments, providing longer-form walkthroughs of course materia"
     },
     {
-      "id": "a5142a0c007f45f4",
+      "id": "cb98e351ab41f415",
+      "source": "src/data/experience.js",
+      "sourceType": "structured-data",
+      "title": "Experience",
+      "section": "Teaching Assistant, Introduction to Data Science",
+      "url": null,
+      "content": "l, troubleshooting notebooks and technical setup issues, and answering individual and group questions."
+    },
+    {
+      "id": "6a1418b6b3e52f9a",
       "source": "src/data/experience.js",
       "sourceType": "structured-data",
       "title": "Experience",
       "section": "Research Assistant (Finance)",
       "url": null,
-      "content": "Role: Research Assistant (Finance)\nOrganization: Rutgers University\nPeriod: Oct 2023 — Jul 2025\nTags:\nResearch, Academic\nBullets:\nBuilt an end-to-end financial text analytics pipeline by collecting and preprocessing more than 7,500 earnings call transcripts from Capital IQ using Python and R for downstream sentiment and disclosure analysis., Developed a FinBERT-assisted sentiment annotation workflow combining structured prompt engineering with manual quality assurance to improve consistency across thousands of financial documents., Constructed and validated a database of over 23,500 equity analysts using automated entity resolution and Selenium-based web scraping, reducing more than 3,700 ambiguous records to only 54 unresolved matches."
+      "content": "Role: Research Assistant (Finance)\nOrganization: Rutgers University\nPeriod: Oct 2023 — May 2025\nTags:\nResearch, Academic\nBullets:\nBuilt an end-to-end financial text analytics pipeline by collecting and preprocessing more than 7,500 earnings call transcripts from Capital IQ using Python and R for downstream sentiment and disclosure analysis., Developed a FinBERT-assisted sentiment annotation workflow combining structured prompt engineering with manual quality assurance to improve consistency across thousands of financial documents., Constructed a database of more than 23,500 equity analysts by integrating Capital IQ records with public biographies, institutional webpages, and CVs., Developed a Selenium/ChromeDriver entity-resolution workflow to investigate abbreviated and alternate names, reducing approximately 3,750 potential duplicate or uncertain matches to 1,800 candidates requiring manual review., Manually verified the remaining candidates and reduced the unresolved analyst count to 54 records, improving dataset completeness and identity matching for downstream empirical analysis."
     },
     {
-      "id": "5c61193a7d74eb1b",
+      "id": "c6dc6d3c9689fd9e",
       "source": "src/data/experience.js",
       "sourceType": "structured-data",
       "title": "Experience",
       "section": "Research Assistant (Health Economics)",
       "url": null,
-      "content": "Role: Research Assistant (Health Economics)\nOrganization: Rutgers University\nPeriod: Jan 2023 — Dec 2025\nTags:\nResearch, Academic\nBullets:\nConducted a systematic review of more than 60 health economics studies to identify clinically relevant outcomes and inform statistical modeling of adolescent health behaviors., Developed generalized linear mixed models (GLMMs) and structural equation models (SEM) using Youth Risk Behavior Survey (YRBS) data to study behavioral, demographic, and socioeconomic determinants of adolescent health."
+      "content": "Role: Research Assistant (Health Economics)\nOrganization: Rutgers University\nPeriod: Jan 2023 — May 2025\nTags:\nResearch, Academic\nBullets:\nConducted a systematic review of more than 60 health economics studies to identify quality-adjusted life years, healthcare-utilization measures, and socioeconomic determinants relevant to adolescent health research., Developed generalized linear mixed models with interaction effects using Youth Risk Behavior Survey data, comparing nested specifications through likelihood-ratio tests, information criteria, and diagnostic analyses., Designed structural equation models to study direct and indirect pathways connecting latent behavioral constructs with observed demographic and socioeconomic variables., Benchmarked economics curricula at peer universities, interviewed current economics students, and synthesized the evidence into recommendations for curriculum development, outreach, and increased program enrollment."
     },
     {
-      "id": "3ea6fafe2048dd4e",
+      "id": "9af76be88f2f749c",
       "source": "src/data/experience.js",
       "sourceType": "structured-data",
       "title": "Experience",
       "section": "Research Assistant (Labor Economics)",
       "url": null,
-      "content": "Role: Research Assistant (Labor Economics)\nOrganization: Rutgers University\nPeriod: Jan 2023 — May 2023\nTags:\nResearch, Academic\nBullets:\nInvestigated the relationship between telecommunications infrastructure and economic development in Egypt through causal econometric modeling., Implemented Difference-in-Differences, Instrumental Variable, and augmented Solow growth models in STATA while evaluating robustness, identification assumptions, and alternative model specifications."
+      "content": "Role: Research Assistant (Labor Economics)\nOrganization: Rutgers University\nPeriod: Jan 2023 — Jan 2024\nTags:\nResearch, Academic\nBullets:\nReviewed the telecommunications and economic-development literature to identify causal strategies, variable definitions, and empirical growth models for a manuscript and conference presentation focused on Egypt., Implemented difference-in-differences models in STATA to estimate changes in regional economic outcomes around major telecommunications investments, testing alternative treatment definitions and specifications., Developed instrumental-variable models and evaluated first-stage relevance, weak-instrument diagnostics, overidentification tests, and specification sensitivity to address potential endogeneity., Estimated long-run telecommunications contributions using an augmented Solow growth model and compared functional forms and interaction structures for productivity, labor-market, and regional-development outcomes."
     },
     {
-      "id": "48f3834c340dcc0b",
+      "id": "cc028e805a4fa67d",
       "source": "src/data/experience.js",
       "sourceType": "structured-data",
       "title": "Experience",
       "section": "Teaching Assistant, Bayesian Statistics for Physical Sciences",
       "url": null,
-      "content": "Role: Teaching Assistant, Bayesian Statistics for Physical Sciences\nOrganization: Johns Hopkins University\nPeriod: Jan 2026 — May 2026\nTags:\nAcademic\nBullets:\nDesigned and graded coursework covering Bayesian inference, probabilistic modeling, and decision theory while developing detailed solution guides and constructive student feedback., Created computational demonstrations and lecture materials illustrating Approximate Bayesian Computation (ABC), Markov chain Monte Carlo (MCMC), and Bayesian simulation using Python and Mathematica."
+      "content": "Role: Teaching Assistant, Bayesian Statistics for Physical Sciences\nOrganization: Johns Hopkins University\nPeriod: Jan 2026 — May 2026\nTags:\nAcademic\nBullets:\nDesigned and graded coursework covering Bayesian inference, probabilistic modeling, and decision theory while developing detailed solution guides and constructive student feedback., Collaborated with the instructor to design exercises based on particle-detector experiments, astrophysics, and cosmology, connecting statistical inference to realistic physical-science problems., Created computational demonstrations and lecture materials illustrating Approximate Bayesian Computation (ABC), Markov chain Monte Carlo (MCMC), and Bayesian simulation using Python and Mathematica."
     },
     {
-      "id": "8ee5c37195fbd7c2",
+      "id": "a5b82995d43c4c18",
       "source": "src/data/experience.js",
       "sourceType": "structured-data",
       "title": "Experience",
       "section": "Statistics & Calculus Tutor",
       "url": null,
-      "content": "Role: Statistics & Calculus Tutor\nOrganization: Rutgers University\nPeriod: Jan 2022 — May 2025\nTags:\nAcademic\nBullets:\nDelivered more than 150 tutoring sessions in statistics and calculus, adapting mathematical concepts for students across finance, economics, nursing, engineering, and the natural sciences., Designed supplemental instruction sessions emphasizing conceptual understanding and problem-solving, contributing to an approximately 15% increase in average exam performance."
+      "content": "Role: Statistics & Calculus Tutor\nOrganization: Rutgers University\nPeriod: Jan 2022 — May 2025\nTags:\nAcademic\nBullets:\nDelivered more than 150 tutoring sessions in statistics and calculus, adapting mathematical concepts for students across finance, economics, nursing, engineering, and the natural sciences., Designed supplemental instruction sessions emphasizing conceptual understanding, problem-solving strategy, and exam preparation, contributing to an approximately 15% increase in average exam performance among participating students., Mentored students on quantitative reasoning, coursework, and academic planning by adapting explanations to different learning styles and connecting mathematical methods to discipline-specific decisions."
     },
     {
-      "id": "a7a7b12e2a600685",
+      "id": "58806d14aeae87e7",
       "source": "src/data/experience.js",
       "sourceType": "structured-data",
       "title": "Experience",
-      "section": "Club Leadership",
+      "section": "Co-Founder & Secretary, Student Finance Association",
       "url": null,
-      "content": "Role: Club Leadership\nOrganization: Rutgers University\nPeriod: Oct 2022 — May 2025\nTags:\nLeadership\nBullets:\nHelped grow the organization by approximately 400% through strategic event planning, recruitment, and leadership development across more than 20 professional events., Developed and maintained the organization's internal operations handbook ('The Big Book of SFA') to improve leadership continuity, documentation, and knowledge transfer."
+      "content": "Role: Co-Founder & Secretary, Student Finance Association\nOrganization: Rutgers University\nPeriod: Oct 2022 — May 2025\nTags:\nLeadership\nBullets:\nAdvised organizational strategy and coordinated more than 20 professional-development, networking, and educational events, contributing to approximately 400% membership growth., Maintained executive-board schedules, meeting records, operational documentation, and the organization's internal handbook ('The Big Book of SFA') to improve leadership continuity and knowledge transfer., Designed targeted recruitment and outreach campaigns, coordinated campus advertising, and strengthened relationships with faculty, alumni, and industry partners while mentoring incoming executive-board members."
     },
     {
       "id": "61539e0da14fab5a",
@@ -2578,148 +3307,229 @@
       "content": "Label: Python Libraries\nItems:\nPyTorch, scikit-learn, scikit-fda, pandas, NumPy, SciPy, OpenCV, CVXPY, Pyro, sentence-transformers, Selenium, LangChain, LangGraph"
     },
     {
-      "id": "9d9f84e70d1be4b6",
+      "id": "fad15a5509f73a7c",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "Interpretable Gene Programs or Foundation Models?",
       "url": null,
-      "content": "Name: Interpretable Gene Programs or Foundation Models?\nDescription: An ongoing study comparing pretrained scGPT representations, sparse dictionary-learned gene programs, and processed gene-expression features for cell-type classification using public single-cell RNA-sequencing data. Each representation is evaluated with the same regularized multinomial logistic regression classifier using Macro-F1, balanced accuracy, and predictive log loss, while gene weights and cell-type activation patterns are examined to characterize the tradeoff between predictive performance and interpretability.\nTech:\nPython, scGPT, Colab, Rockfish Clusters\nLink: https://github.com/JonathanMa03/gene-complexity\nCategory: Biostatistics / Deep Learning / Optimization"
+      "content": "Name: Interpretable Gene Programs or Foundation Models?\nDescription: A completed study comparing processed gene expression, sparse dictionary learning (SDL), and a frozen scGPT encoder for classifying 8,506 human pancreatic single cells across ten cell types with a common regularized multinomial logistic classifier. Expression achieved the highest held-out Macro-F1 (0.9939), followed by SDL (0.9810) and scGPT (0.9624); SDL compressed 2,000 genes into 64 coordinates with about 11 active atoms per validation cell. In nested donor-held-out evaluation, mean Macro-F1 was 0.9246 for expression, 0.9215 for SDL, and 0.8823 for scGPT. Repeated SDL fits preserved predictive performance but recovered only moderately stable atoms, showing that useful compression does not by itself establish reproducible biological gene programs.\nResults:\nProcessed expression produced the strongest ordinary held-out Macro-F1 at 0.9939, followed by sparse dictionary learning at 0.9810 and frozen scGPT embeddings at 0.9624., Under the harder nested donor-held-out design, mean Macro-F1 was 0.9246 for expression, 0.9215 for sparse dictionary learning, and 0.8823 for scGPT., Sparse dictionary learning compressed 2,000 gene features into 64 coordinates with roughly 11 active atoms per validation cell while retaining most of the predictive performance., Repeated sparse-dictionary fits were predictively consistent but only moderately stable at the atom level, cautioning against treating every learned atom as a reproducible biological program.\nTech:\nPython, scikit-learn, scGPT, Single-Cell RNA-seq, Sparse Dictio"
     },
     {
-      "id": "fb2c249925415673",
+      "id": "b38846f4e8e7a7ff",
+      "source": "src/data/projects.js",
+      "sourceType": "structured-data",
+      "title": "Projects",
+      "section": "Interpretable Gene Programs or Foundation Models?",
+      "url": null,
+      "content": "nary Learning, Multinomial Logistic Regression\nLink: https://github.com/JonathanMa03/gene-complexity\nCategory: Biostatistics / Deep Learning / Optimization"
+    },
+    {
+      "id": "e0842516750f4585",
+      "source": "src/data/projects.js",
+      "sourceType": "structured-data",
+      "title": "Projects",
+      "section": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "url": null,
+      "content": "Name: Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD\nDescription: An exploratory longitudinal imaging study of 82 eyes from 82 patients examining whether baseline sub-RPE en face OCT texture heterogeneity outside established persistent hypertransmission defects predicts later visual-function decline. The pipeline excludes broad HTD regions, extracts multiscale difference-of-Gaussian and GLCM texture features within a central 4-mm circle, and evaluates BCVA, LLVA, Moorfields acuity, and reading acuity with covariate-adjusted linear mixed models. Higher local-contrast fraction was associated with faster decline across all four functional outcomes, while baseline cross-sectional associations were not significant and GLCM features were comparatively weak. The findings are exploratory and require robustness testing and external validation.\nResults:\nThe longitudinal analysis included 82 eyes, with 71, 51, and 31 eyes contributing 12-, 18-, and 24-month follow-up visits, respectively., A one-standard-deviation increase in high-local-contrast area fraction was associated with faster annual decline in BCVA (-2.2 letters), MAT (-2.9 letters), LLVA (-1.7 letters), and reading acuity (+0.06 logRAD)., Bright- and dark-core fractions showed similar longitudinal associations, whereas conventional GLCM features were comparatively weak and baseline cross-sectional associations were not significant., These are exploratory associations independent of measured HTD burden; robustness studies, composite-score development, and external validation remai"
+    },
+    {
+      "id": "15bd8d53033312bf",
+      "source": "src/data/projects.js",
+      "sourceType": "structured-data",
+      "title": "Projects",
+      "section": "Sub-RPE En Face OCT Texture Heterogeneity and Visual Function Decline in Early Atrophic AMD",
+      "url": null,
+      "content": "n necessary.\nTech:\nPython, Retinal OCT, Texture Analysis, Difference-of-Gaussian, GLCM, Linear Mixed Models\nLink: https://github.com/JonathanMa03/barcoding-amd\nCategory: Computer Vision / Biostatistics / Medical Imaging"
+    },
+    {
+      "id": "84d2466f07993165",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "Modern AutoCrit: Automated Eligibility Criteria Extraction for Clinical Trials",
       "url": null,
-      "content": "Name: Modern AutoCrit: Automated Eligibility Criteria Extraction for Clinical Trials\nDescription: An LLM-powered framework for extracting, validating, and standardizing clinical trial eligibility criteria from ClinicalTrials.gov. The platform replaces LangChain dependencies with a modular OpenAI SDK architecture, integrates ICD-10 and RxNorm terminology normalization, and includes an independent validation agent that automatically compares extracted criteria against the original XML records. The system achieved an Exact Match score of 91.8% and an F1 score of 0.96 while supporting multiple foundation models, structured exports, desktop and command-line interfaces, and reproducible clinical NLP workflows.\nTech:\nPython, OpenAI SDK, SQLite, ICD-10, RxNorm, Cloudflare Workers, Tkinter\nLink: https://github.com/JonathanMa03/modern-autocrit\nCategory: NLP / Dashboarding / Explainable AI / Biostatistics"
+      "content": "Name: Modern AutoCrit: Automated Eligibility Criteria Extraction for Clinical Trials\nDescription: An LLM-powered framework for extracting, validating, and standardizing clinical trial eligibility criteria from ClinicalTrials.gov. The platform replaces LangChain dependencies with a modular OpenAI SDK architecture, integrates ICD-10 and RxNorm terminology normalization, and includes an independent validation agent that automatically compares extracted criteria against the original XML records. The system achieved an Exact Match score of 91.8% and an F1 score of 0.96 while supporting multiple foundation models, structured exports, desktop and command-line interfaces, and reproducible clinical NLP workflows.\nResults:\nThe independent validation workflow reached 91.8% Exact Match and 0.96 F1 against reviewed eligibility-criteria records., The system preserves source provenance while converting free-text eligibility prose into reviewed atomic criteria and structured clinical fields., ICD-10, RxNorm, abbreviation expansion, and clinically aware semantic checks reduce terminology mismatch and distinguish lexically similar but clinically contradictory criteria., Structured logs, token monitoring, retries, tests, exports, and both command-line and desktop interfaces make the extraction workflow inspectable and reproducible rather than a one-off prompt pipeline.\nTech:\nPython, OpenAI SDK, SQLite, ICD-10, RxNorm, Cloudflare Workers, Tkinter\nLink: https://github.com/JonathanMa03/modern-autocrit\nCategory: NLP / Dashboarding / Explainable AI / Biostatistics"
     },
     {
-      "id": "58a80ad8413f39d7",
+      "id": "964e0ab114ce2860",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "TriAlign: Beyond Textual Similarity in Clinical Trial Eligibility Matching",
       "url": null,
-      "content": "Name: TriAlign: Beyond Textual Similarity in Clinical Trial Eligibility Matching\nDescription: An explainable framework for determining when clinical-trial eligibility criteria are similar in clinical meaning rather than merely similar in wording. Building on reviewed, atomic Modern AutoCrit outputs, TriAlign combines lexical and dense retrieval with matched and unmatched criterion scoring, two-stage importance weighting, selectable manual and equal-weight baselines, and a judge/critic evidence pipeline to produce trial-wide similarity scores; clinical validation and a trained continuous scoring model remain future work.\nTech:\nPython, BioBERT Embedding, ClinicalTrials API, Agentic AI, SHAP-ley\nLink: https://github.com/JonathanMa03/trialign\nCategory: NLP / Dashboarding / Explainable AI / Biostatistics"
+      "content": "Name: TriAlign: Beyond Textual Similarity in Clinical Trial Eligibility Matching\nDescription: A completed local agent-assisted system for comparing extracted clinical-trial eligibility criteria with source checks, exact comparison tools, judge/critic reconciliation, abstention, and visible unmatched accounting. Its frozen corpus contains 3,537 criteria across 100 trials. On 405 scored criteria from 15 model-held-out trials, a fine-tuned context-aware MPNet importance model achieved 9.57-point trial-macro MAE versus 10.23 for TF-IDF plus ridge, but the paired 95% interval for the difference included zero. A saved comparison demonstrates evidence-linked scoring and shows how discarding unmatched criteria can radically change the result. Retrieval relevance, clinical agreement, and the trial-wide score remain independently unvalidated.\nResults:\nThe frozen evaluation corpus contains 3,537 reviewed criteria from 100 clinical trials, including 405 scored criteria from 15 model-held-out trials., The context-aware MPNet importance regressor achieved 9.57-point trial-macro MAE, compared with 10.23 for TF-IDF plus ridge; the paired uncertainty interval still crossed zero., The model placed 62.2% of predictions within ten importance points and achieved 0.532 within-trial rank correlation., A saved trial comparison shows that excluding unmatched criteria can materially change the trial-wide score, motivating explicit unmatched accounting; clinical agreement and whole-score validity remain unestablished.\nTech:\nPython, MPNet, TF-IDF / BM25, BioLORD / BioBERT, Agentic AI, Clinical NLP\nLin"
     },
     {
-      "id": "fcfeef7cb7239ef9",
+      "id": "ff8c7cd4167636a0",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
-      "section": "Digital Professor",
+      "section": "TriAlign: Beyond Textual Similarity in Clinical Trial Eligibility Matching",
       "url": null,
-      "content": "Name: Digital Professor\nDescription: A course-aware tutoring system that captures student work, grounds assistance in instructor-provided course material, tracks evidence of student understanding, and returns an appropriate tutoring action. The architecture is designed to remain course-agnostic, with Calculus serving as the current reference course for implementation and validation.\nTech:\nPython, RAG, Jira, Agentic AI, Educational AI\nLink: https://github.com/digital-professor-lab/digital-professor\nCategory: Agentic AI / Project Management / Software Engineering"
+      "content": "k: https://github.com/JonathanMa03/trialign\nCategory: NLP / Dashboarding / Explainable AI / Biostatistics"
     },
     {
-      "id": "37d541dc03ae25c8",
+      "id": "04111c68c0a41df7",
+      "source": "src/data/projects.js",
+      "sourceType": "structured-data",
+      "title": "Projects",
+      "section": "Digital Professor: Course-Aware Adaptive Tutoring and Assessment",
+      "url": null,
+      "content": "Name: Digital Professor: Course-Aware Adaptive Tutoring and Assessment\nDescription: A completed course-aware tutoring prototype that uses instructor-assigned readings and a student's own typed, handwritten, or spoken work to choose the next grounded hint or question. The system preserves source provenance, confirms handwriting transcription, builds Student Evidence across attempts, supports adaptive quizzes, and gives instructors professor-mode activities with attendance and topic-level summaries. In a Calculus I demonstration it mapped six units and 32 concepts; an optional passage-support checker correctly classified 25 of 28 labeled examples without accepting an unsuitable passage. Learning gains, live-classroom effectiveness, privacy controls, and scalability remain future evaluation work.\nResults:\nThe Calculus I demonstration mapped six instructional units and 32 concepts into a prerequisite-aware CourseContext, while retaining document version, page, and line provenance., An optional passage-support checker correctly classified 25 of 28 labeled cases, accepted no unsuitable passages, and missed three suitable passages; rules alone correctly classified 18 and accepted eight unsuitable passages., Automated activity testing verified that two simulated participants could join, rejoin, answer questions, and appear in instructor summaries while an unrelated activity remained isolated., The project demonstrates functioning tutoring and classroom workflows, not measured learning gains; live-classroom effectiveness, privacy, enrollment controls, and scale remain future evaluat"
+    },
+    {
+      "id": "4986f86c0813546c",
+      "source": "src/data/projects.js",
+      "sourceType": "structured-data",
+      "title": "Projects",
+      "section": "Digital Professor: Course-Aware Adaptive Tutoring and Assessment",
+      "url": null,
+      "content": "ion work.\nTech:\nPython, FastAPI, RAG, Adaptive Assessment, Agentic AI, Tavus, pytest\nLink: https://github.com/digital-professor-lab/digital-professor\nCategory: Agentic AI / Educational AI / Software Engineering"
+    },
+    {
+      "id": "eeaa5cd945fb0c3e",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "TronRL: Online Reinforcement Learning for Human-Agent Adaptation",
       "url": null,
-      "content": "Name: TronRL: Online Reinforcement Learning for Human-Agent Adaptation\nDescription: A custom human-versus-agent Tron environment for studying online reinforcement learning under nonstationary opponent behavior. The framework includes scripted baseline agents, PPO pretraining, gameplay logging, replay analysis, checkpointing, continual learning experiments, and infrastructure for evaluating adaptation speed and catastrophic forgetting.\nTech:\nPython, Gymnasium, Stable-Baselines3, PyTorch\nLink: https://github.com/JonathanMa03/tron-online-rl\nCategory: Reinforcement Learning / Software Engineering / Human-Agent Interaction"
+      "content": "Name: TronRL: Online Reinforcement Learning for Human-Agent Adaptation\nDescription: A custom human-versus-agent Tron environment for studying online reinforcement learning under nonstationary opponent behavior. The framework includes scripted baseline agents, PPO pretraining, gameplay logging, replay analysis, checkpointing, continual learning experiments, and infrastructure for evaluating adaptation speed and catastrophic forgetting.\nResults:\nThe repository delivers a playable Pygame Tron environment with random, greedy, aggressive, and defensive scripted opponents plus a Gymnasium-compatible training interface., A Stable-Baselines3 PPO pipeline supports seeded training, convolutional feature extraction, TensorBoard logging, periodic checkpoints, and deterministic or stochastic evaluation., The evaluation harness records wins, losses, draws, reward, episode length, and collision types across configurable opponents, providing the measurement layer needed for adaptation experiments., Online policy updating and human-strategy adaptation remain research targets; the repository does not yet report a completed adaptation-speed or catastrophic-forgetting benchmark.\nTech:\nPython, Gymnasium, Stable-Baselines3, PyTorch\nLink: https://github.com/JonathanMa03/tron-online-rl\nCategory: Reinforcement Learning / Software Engineering / Human-Agent Interaction"
     },
     {
-      "id": "823cb2121b709ae6",
+      "id": "5a88a169a5c885b4",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "DiffIndEye: Diffusion-Based Retinal OCT Inpainting",
       "url": null,
-      "content": "Name: DiffIndEye: Diffusion-Based Retinal OCT Inpainting\nDescription: Research-oriented framework for studying diffusion-based image inpainting on retinal OCT scans. The project treats OCT reconstruction as an inverse problem, where partially masked retinal images are reconstructed using classical baselines and conditional DDPMs. It includes preprocessing pipelines, synthetic stripe corruption, baseline inpainting methods, modular diffusion training, checkpoint-based evaluation, and reproducible reconstruction experiments.\nTech:\nPython, PyTorch, Medical Imaging, OpenCV\nLink: https://github.com/JonathanMa03/diff-in-eye\nCategory: Computer Vision / Biostatistics / Explainable AI"
+      "content": "Name: DiffIndEye: Diffusion-Based Retinal OCT Inpainting\nDescription: A reproducible retinal OCT inpainting study comparing deterministic baselines with conditional DDPMs under synthetic stripe corruption. Telea inpainting was the strongest method (MSE 0.011, MAE 0.071, PSNR 28.58), followed by PDE diffusion (MSE 0.032, PSNR 22.81). The initial and U-Net DDPMs trained stably but produced substantially weaker reconstruction (PSNR 12.01 and 12.14), showing that successful denoising optimization does not guarantee anatomically coherent retinal recovery. The result establishes strong classical baselines and identifies spatial inductive bias, multi-scale features, and long-range anatomical continuity as the central next-step challenges.\nResults:\nTelea inpainting led the benchmark with mean MSE 0.011, MAE 0.071, and PSNR 28.58; PDE diffusion followed at MSE 0.032, MAE 0.151, and PSNR 22.81., Gaussian blur and zero-fill were substantially weaker, with PSNR values of 16.14 and 15.15, respectively., The initial DDPM and U-Net DDPM optimized stably but reached only 12.01 and 12.14 PSNR, with blur, layer misalignment, and loss of fine retinal boundaries., The negative result is scientifically useful: for this controlled local-corruption task, strong geometric inductive bias outweighed generative-model complexity, creating a clear benchmark for future attention, multi-scale, and uncertainty-aware models.\nTech:\nPython, PyTorch, Medical Imaging, OpenCV\nLink: https://github.com/JonathanMa03/diff-in-eye\nCategory: Computer Vision / Biostatistics / Explainable AI"
     },
     {
-      "id": "b688e2719d6e2537",
+      "id": "0d4204e3fe60d4f3",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "CovarRecon-IPD: Approximate Individual Patient Data Reconstruction using Ant Colony Optimization",
       "url": null,
-      "content": "Name: CovarRecon-IPD: Approximate Individual Patient Data Reconstruction using Ant Colony Optimization\nDescription: A research framework for quantifying uncertainty in reconstructed individual patient data (IPD) from published clinical trials. Rather than treating reconstructed datasets as fixed, the project explores the geometry of the feasible reconstruction space using Monte Carlo sampling, simulated tempering, extremal optimization, and ant colony optimization to study how treatment-effect estimates vary across admissible patient-level assignments.\nTech:\nPython, NumPy, SciPy, Survival Analysis, Optimization\nLink: https://github.com/JonathanMa03/covar-recon-IPD/tree/main\nCategory: Biostatistics / Computer Vision / NLP / Optimization"
+      "content": "Name: CovarRecon-IPD: Approximate Individual Patient Data Reconstruction using Ant Colony Optimization\nDescription: A proof-of-concept framework for quantifying uncertainty in subgroup labels reconstructed from aggregate clinical-trial evidence. In a seeded 200-patient synthetic experiment, 5,000 feasible Monte Carlo assignments produced 12-month RMST treatment effects from -1.839 to 3.664 around a true-label effect of 1.290, while constraint-preserving simulated tempering found a much wider -6.761 to 6.774 range. A MAPLE handoff experiment satisfied all treatment/event count constraints and reproduced the true-label RMST effect closely (1.817 versus 1.765) despite only 54.5% label agreement, demonstrating that similar aggregate conclusions can conceal substantial patient-level non-identifiability. Richer clinical constraints and real-trial validation remain ongoing.\nResults:\nIn the seeded 200-patient proof of concept, 5,000 feasible Monte Carlo assignments yielded RMST effects from -1.839 to 3.664, while the true-label effect was 1.290., Constraint-preserving simulated tempering reached -6.761 and 6.774, showing that random feasible sampling can substantially understate boundary uncertainty., In a separate 400-patient MAPLE integration test, reconstructed labels achieved only 54.5% agreement with hidden labels but satisfied every treatment/event count constraint; the RMST estimate was 1.817 versus a true-label value of 1.765., Fast extremal-optimization candidates were wider still, but they rely on a surrogate fitness score and require richer MAPLE constraint checks before"
     },
     {
-      "id": "3dbc0f35d7e1ab60",
+      "id": "cf65bb087e5f4a02",
+      "source": "src/data/projects.js",
+      "sourceType": "structured-data",
+      "title": "Projects",
+      "section": "CovarRecon-IPD: Approximate Individual Patient Data Reconstruction using Ant Colony Optimization",
+      "url": null,
+      "content": "being treated as valid scientific bounds.\nTech:\nPython, NumPy, SciPy, Survival Analysis, Optimization\nLink: https://github.com/JonathanMa03/covar-recon-IPD/tree/main\nCategory: Biostatistics / Computer Vision / NLP / Optimization"
+    },
+    {
+      "id": "d69b8cac76338dd8",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "Diffusion-Based Topic Evolution in Biomedical Literature",
       "url": null,
-      "content": "Name: Diffusion-Based Topic Evolution in Biomedical Literature\nDescription: Builds a dynamic framework for modeling how biomedical research topics evolve over time using modern machine learning and probabilistic methods. PubMed abstracts are collected, embedded, clustered, and aligned into trajectories. A diffusion model captures uncertainty and nonlinear topic evolution.\nTech:\nPython, pandas, PyTorch, SQLite, sentence-transformers, plotly\nLink: https://github.com/JonathanMa03/diffusion-topic-evaluation\nCategory: Deep Learning / NLP / Biostatistics"
+      "content": "Name: Diffusion-Based Topic Evolution in Biomedical Literature\nDescription: An end-to-end framework that converts temporally grouped biomedical abstracts into HDBSCAN topic clusters, aligns them into lineages, measures semantic movement, and learns stochastic trajectory distributions with a PyTorch diffusion model. Analysis of early COVID-19 literature recovered persistent high-volume lineages in clinical care and public-health/workforce research alongside short-lived themes in infodemic analysis and mobility modeling. PCA trajectories showed that structural persistence does not imply semantic stability: a lineage can survive while its underlying meaning continues to drift. The diffusion component generates multiple plausible future paths, although calibrated forecasting and tighter lineage labeling remain ongoing work.\nResults:\nThe pipeline produced interpretable lineage, cosine-similarity, movement-norm, PCA, and UMAP outputs across saved biomedical runs rather than relying on a single static topic model., Early COVID-19 analysis recovered persistent, high-volume Clinical Care & Patients and Public Health & Workforce Impact lineages alongside shorter-lived infodemic and mobility-modeling themes., Semantic trajectories varied substantially: some topics moved sharply while others remained nearly linear, demonstrating that structural persistence and semantic stability are distinct properties., The diffusion model represents topic evolution as a distribution of plausible trajectories rather than a single extrapolation; forecasting integration, calibration, and lineage-label r"
     },
     {
-      "id": "ee2e7e4b4f1b06c8",
+      "id": "5c6fc2622ebbbb7c",
+      "source": "src/data/projects.js",
+      "sourceType": "structured-data",
+      "title": "Projects",
+      "section": "Diffusion-Based Topic Evolution in Biomedical Literature",
+      "url": null,
+      "content": "efinement remain in progress.\nTech:\nPython, pandas, PyTorch, SQLite, sentence-transformers, plotly\nLink: https://github.com/JonathanMa03/diffusion-topic-evaluation\nCategory: Deep Learning / NLP / Biostatistics"
+    },
+    {
+      "id": "87750336e0065595",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "Causal Survival Inference from Reconstructed IPD",
       "url": null,
-      "content": "Name: Causal Survival Inference from Reconstructed IPD\nDescription: A Bayesian nonparametric framework for estimating causal treatment effects from reconstructed Kaplan–Meier data. Combines covariate augmentation, target-population reweighting, and uncertainty quantification via Dirichlet weighting, with a model-based NTR hazard extension. Demonstrates that reconstruction pipelines and modeling assumptions can materially change clinical conclusions.\nTech:\nPython, pandas, numpy, matplotlib\nLink: https://github.com/JonathanMa03/NPBS-project-MaZhu\nCategory: Computer Vision / Biostatistics / Explainable AI"
+      "content": "Name: Causal Survival Inference from Reconstructed IPD\nDescription: A Bayesian nonparametric framework for estimating causal treatment effects from reconstructed Kaplan–Meier data. Combines covariate augmentation, target-population reweighting, and uncertainty quantification via Dirichlet weighting, with a model-based NTR hazard extension. Demonstrates that reconstruction pipelines and modeling assumptions can materially change clinical conclusions.\nResults:\nThe project links Kaplan-Meier reconstruction, auxiliary covariate generation, target-population weighting, and survival estimation in one auditable pipeline., Dirichlet weighting propagates uncertainty in patient weights into posterior survival contrasts instead of treating reconstructed patient records as fixed observations., Simulation and stress-test notebooks compare naive pooling, parametric balancing, and Bayesian nonparametric reweighting through bias, RMSE, and interval coverage., The implementation is best interpreted as a methodological framework: conclusions remain sensitive to reconstruction and survival-model assumptions, and broader real-data validation is still required.\nTech:\nPython, pandas, numpy, matplotlib\nLink: https://github.com/JonathanMa03/NPBS-project-MaZhu\nCategory: Computer Vision / Biostatistics / Explainable AI"
     },
     {
-      "id": "e17d0ea0cfe79769",
+      "id": "0158eb9df9f54077",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "CA-RNN: Calibration-Aware Recurrent Neural Networks",
       "url": null,
-      "content": "Name: CA-RNN: Calibration-Aware Recurrent Neural Networks\nDescription: My master's thesis develops CA-RNN and CA-BRNN, multivariate probabilistic forecasting models that augment joint negative log likelihood with differentiable projected-PIT and temporal PIT-moment penalties to target distributional and sequential calibration during training. Frequentist and variational Bayesian variants are evaluated against historical, VAR, and VAR-GARCH benchmarks across controlled data-generating processes, market regimes, distribution shifts, ablations, and a disjoint external asset panel. The project is packaged as a reproducible PyTorch library with leakage-safe chronological splits, deterministic seeds, validation checkpointing, automated tests, structured experiment artifacts, and prespecified bootstrap inference.\nTech:\nPython, PyTorch, Variational Inference, Probabilistic Forecasting, Calibration, Time Series\nLink: https://github.com/JonathanMa03/innovative-droBVAR\nCategory: Deep Learning / Optimization / Finance"
+      "content": "Name: CA-RNN: Calibration-Aware Recurrent Neural Networks\nDescription: My completed master's thesis develops CA-RNN, a one-step-ahead multivariate recurrent Gaussian forecaster that augments likelihood training with differentiable projected-PIT and chronological lagged PIT-moment penalties. The work establishes limits of finite calibration objectives and evaluates frequentist and variational Bayesian counterparts through calibration-weight sweeps, temporal ablations, paired financial experiments, a disjoint external asset panel, and controlled innovation-scale shifts. Heavier projected-PIT regularization reduced its target discrepancy over much of the development sweep while worsening proper scores; the lagged penalty improved selected development diagnostics; external financial evidence was mixed; and CA-RNN improved all reported criteria at both controlled scale increases. The project is packaged as a reproducible PyTorch library with leakage-safe splits, deterministic seeds, matched initialization, automated tests, structured artifacts, and prespecified bootstrap inference.\nResults:\nProjected-PIT regularization reduced its targeted calibration discrepancy across much of the development sweep, but stronger weights worsened proper scores and exposed a real calibration-sharpness tradeoff., The chronological lagged-PIT penalty improved selected development diagnostics, while evidence on the disjoint external financial panel remained mixed., Under controlled innovation-scale increases, CA-RNN improved every reported criterion at both tested shifts, providing the clearest evid"
     },
     {
-      "id": "2ef678f6f1d837b5",
+      "id": "c47df6b4f6a654fd",
+      "source": "src/data/projects.js",
+      "sourceType": "structured-data",
+      "title": "Projects",
+      "section": "CA-RNN: Calibration-Aware Recurrent Neural Networks",
+      "url": null,
+      "content": "ence of robustness under the prespecified distribution change., Constructive counterexamples establish that finite PIT-grid and lagged-moment penalties cannot identify the full conditional forecast law, so the objective is presented as a targeted diagnostic rather than a universal calibration guarantee.\nTech:\nPython, PyTorch, Variational Inference, Probabilistic Forecasting, Calibration, Time Series\nLink: https://github.com/JonathanMa03/innovative-droBVAR\nCategory: Deep Learning / Optimization / Finance"
+    },
+    {
+      "id": "9220e0328418a10f",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "Bayesian Hierarchical Modeling of Cancer Diagnoses",
       "url": null,
-      "content": "Name: Bayesian Hierarchical Modeling of Cancer Diagnoses\nDescription: Develops a three-level Bayesian hierarchical logistic regression model using SEER data to quantify how tumor, patient, and regional factors contribute to late-stage cancer diagnosis. Parameters are estimated with the No-U-Turn Sampler and assessed using effective sample sizes and convergence diagnostics, while intra-class correlations show that patient-level heterogeneity is substantially stronger than regional variation. A Gaussian Mixture Model applied to posterior patient effects identifies nine risk clusters characterized by age, sex, and tumor features, supporting more individualized early-detection strategies.\nTech:\nR, Bayesian Hierarchical Modeling, NUTS, Gaussian Mixture Models, SEER\nLink: https://absj.org/index.php/absj/article/view/114\nCategory: Statistical Learning / Data Pipelines / Biostatistics"
+      "content": "Name: Bayesian Hierarchical Modeling of Cancer Diagnoses\nDescription: Develops a three-level Bayesian hierarchical logistic regression model using SEER data to quantify how tumor, patient, and regional factors contribute to late-stage cancer diagnosis. Parameters are estimated with the No-U-Turn Sampler and assessed using effective sample sizes and convergence diagnostics, while intra-class correlations show that patient-level heterogeneity is substantially stronger than regional variation. A Gaussian Mixture Model applied to posterior patient effects identifies nine risk clusters characterized by age, sex, and tumor features, supporting more individualized early-detection strategies.\nResults:\nThe three-level model separated tumor-, patient-, and regional-level variation in late-stage diagnosis while propagating posterior uncertainty through NUTS sampling., Intra-class correlations indicated that patient-level heterogeneity was substantially stronger than geographic-region variation., Clustering posterior patient effects with a Gaussian mixture model produced nine risk profiles differentiated by age, sex, and tumor characteristics., The study supports risk-stratified interpretation, while the observational design and registry variables do not establish causal effects or immediate clinical deployment.\nTech:\nR, Bayesian Hierarchical Modeling, NUTS, Gaussian Mixture Models, SEER\nLink: https://absj.org/index.php/absj/article/view/114\nCategory: Statistical Learning / Data Pipelines / Biostatistics"
     },
     {
-      "id": "2dcfbbf2f2de7035",
+      "id": "1229ce1fc5d765a4",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "Comparative Analysis of BVARs with Flexible Innovation Distributions",
       "url": null,
-      "content": "Name: Comparative Analysis of BVARs with Flexible Innovation Distributions\nDescription: Implements and compares Bayesian VAR models with Gaussian, Student-t, mixture, and stochastic volatility innovations for financial time series. Uses MCMC-based inference and rolling forecasts to evaluate predictive densities and tail risk (VaR, ES), demonstrating that regime-aware and heavy-tailed models outperform standard Gaussian assumptions, especially during crisis periods.\nTech:\nPython, numpy, pandas, scipy, matplotlib, PyMC, yfinance\nLink: https://github.com/JonathanMa03/pmlproject-MaZhuTao-SP26\nCategory: Applied Statistics / Machine Learning / Economics"
+      "content": "Name: Comparative Analysis of BVARs with Flexible Innovation Distributions\nDescription: A rolling probabilistic-forecasting comparison of Gaussian, Student-t, two-regime mixture, and stochastic-volatility VARs for daily SPY, QQQ, DIA, and IWN returns. Across 101 one-step-ahead SPY forecasts, the mixture VAR achieved the best mean log predictive score (-1.9656), followed by Student-t (-2.1010), Gaussian (-2.1400), and stochastic volatility (-2.1809). The mixture model also produced the most conservative 5% expected shortfall (-2.8140) and showed smaller score deterioration during market stress, while Student-t residual scaling reduced excess kurtosis. The analysis supports non-Gaussian innovations for tail-aware forecasting, subject to a four-ETF sample, linear dynamics, fixed regimes, and substantial MCMC cost.\nResults:\nAcross 101 rolling one-step-ahead SPY forecasts, mean log predictive score ranked the mixture VAR first (-1.9656), followed by Student-t (-2.1010), Gaussian (-2.1400), and stochastic volatility (-2.1809)., The mixture VAR produced the most conservative 5% expected shortfall at -2.8140 and separated low- and high-volatility regimes that aligned with market-stress periods., Student-t innovations reduced standardized-residual kurtosis and provided the second-best predictive score, showing that even a relatively simple heavy-tail extension improved on the Gaussian benchmark., The ranking was qualitatively consistent under point and Bayesian estimation, but conclusions are limited to four U.S. equity ETFs, linear VAR dynamics, fixed mixture structure, and a compu"
     },
     {
-      "id": "934024cd0d80c380",
+      "id": "90a077b65edc6b86",
+      "source": "src/data/projects.js",
+      "sourceType": "structured-data",
+      "title": "Projects",
+      "section": "Comparative Analysis of BVARs with Flexible Innovation Distributions",
+      "url": null,
+      "content": "tationally constrained MCMC design.\nTech:\nPython, numpy, pandas, scipy, matplotlib, PyMC, yfinance\nLink: https://github.com/JonathanMa03/pmlproject-MaZhuTao-SP26\nCategory: Applied Statistics / Machine Learning / Economics"
+    },
+    {
+      "id": "7a5ebdad242f96b2",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "Predicting Depression: A Comparative ML Approach",
       "url": null,
-      "content": "Name: Predicting Depression: A Comparative ML Approach\nDescription: Compares logistic regression and random forest classifiers for depression detection using a balanced, NSDUH-derived survey dataset with demographic and psychosocial predictors. Decision thresholds were tuned using the geometric mean to prioritize recall and reduce false negatives. Logistic regression achieved 78% accuracy, 88.96% recall, and a 0.9012 AUC, outperforming the random forest's 73.87% accuracy, 88.28% recall, and 0.8882 AUC while retaining greater interpretability.\nTech:\nR, CARET, dplyr, randomForest, Classification, ROC/AUC\nLink: https://github.com/JonathanMa03/Depression-Prediction\nCategory: Statistical Learning / Biostatistics"
+      "content": "Name: Predicting Depression: A Comparative ML Approach\nDescription: Compares logistic regression and random forest classifiers for depression detection using a balanced, NSDUH-derived survey dataset with demographic and psychosocial predictors. Decision thresholds were tuned using the geometric mean to prioritize recall and reduce false negatives. Logistic regression achieved 78% accuracy, 88.96% recall, and a 0.9012 AUC, outperforming the random forest's 73.87% accuracy, 88.28% recall, and 0.8882 AUC while retaining greater interpretability.\nResults:\nThreshold-tuned logistic regression achieved 78.0% accuracy, 88.96% recall, and 0.9012 AUC at a 0.29 decision threshold., The random forest achieved 73.87% accuracy, 88.28% recall, and 0.8882 AUC at a 0.07 threshold., Logistic regression provided the stronger overall discrimination and a more interpretable coefficient-based model while preserving the high recall prioritized for screening., The balanced survey-derived dataset supports comparative modeling, not a clinical diagnostic claim; external calibration and prospective validation would be required for deployment.\nTech:\nR, CARET, dplyr, randomForest, Classification, ROC/AUC\nLink: https://github.com/JonathanMa03/Depression-Prediction\nCategory: Statistical Learning / Biostatistics"
     },
     {
-      "id": "d35fcbbe807a34f6",
+      "id": "b0d8f729616c22e0",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "Analyzing Youth Obesity and Health Inequality",
       "url": null,
-      "content": "Name: Analyzing Youth Obesity and Health Inequality\nDescription: A public health analytics project investigating socioeconomic and racial disparities in adolescent obesity using nearly 40,000 observations from the National Survey of Children's Health (NSCH). The study combines logistic regression with average marginal effects, Concentration and Kakwani Indices, and the PRECEDE–PROCEED framework to quantify how income, healthcare access, parental education, and race influence obesity risk while evaluating equity in existing public health interventions.\nTech:\nR, Logistic Regression, Survey Analysis, Health Economics, Inequality Metrics, Public Health\nLink: https://github.com/JonathanMa03/YouthObesity\nCategory: Economics / Applied Statistics"
+      "content": "Name: Analyzing Youth Obesity and Health Inequality\nDescription: A public health analytics project investigating socioeconomic and racial disparities in adolescent obesity using nearly 40,000 observations from the National Survey of Children's Health (NSCH). The study combines logistic regression with average marginal effects, Concentration and Kakwani Indices, and the PRECEDE–PROCEED framework to quantify how income, healthcare access, parental education, and race influence obesity risk while evaluating equity in existing public health interventions.\nResults:\nThe analysis integrates nearly 40,000 NSCH observations with pooled logistic regression and average marginal effects to compare obesity risk across socioeconomic and demographic groups., Concentration and Kakwani indices extend the analysis beyond average risk by measuring how obesity burden and intervention benefits are distributed across income groups., The PRECEDE-PROCEED framework connects statistical patterns to healthcare access, education, school context, diet, and physical activity, producing policy-relevant rather than purely predictive interpretation., Because the study is observational and relies on survey measures, the findings identify disparities and associations rather than individual-level causal effects.\nTech:\nR, Logistic Regression, Survey Analysis, Health Economics, Inequality Metrics, Public Health\nLink: https://github.com/JonathanMa03/YouthObesity\nCategory: Economics / Applied Statistics"
     },
     {
-      "id": "d38bc152b0a985ff",
+      "id": "8646601bb749d50d",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "Stock Price Forecasting Dashboard",
       "url": null,
-      "content": "Name: Stock Price Forecasting Dashboard\nDescription: A modular neural-network forecasting application that retrieves historical market data from Yahoo Finance, supports exploratory analysis and model experimentation, and displays historical prices alongside forecasts in an interactive dashboard. Separate data collection, EDA, training, and dashboard modules—together with a notebook walkthrough and saved outputs—make the workflow easier to reproduce, inspect, and extend.\nTech:\nPython, yfinance, pandas, NumPy, neuralforecast, Plotly, Dash\nLink: https://github.com/JonathanMa03/Stock-Forecaster\nCategory: Finance / Deep Learning / Dashboarding / Data Pipelines"
+      "content": "Name: Stock Price Forecasting Dashboard\nDescription: A modular neural-network forecasting application that retrieves historical market data from Yahoo Finance, supports exploratory analysis and model experimentation, and displays historical prices alongside forecasts in an interactive dashboard. Separate data collection, EDA, training, and dashboard modules—together with a notebook walkthrough and saved outputs—make the workflow easier to reproduce, inspect, and extend.\nResults:\nThe completed application connects Yahoo Finance ingestion, exploratory analysis, neural forecasting, saved artifacts, and Plotly/Dash visualization in a modular workflow., Users can inspect historical prices and generated forecasts interactively while keeping data collection, model training, and presentation logic separated for reproducibility., Notebook walkthroughs and persisted outputs make experiments easier to audit and extend than an opaque end-to-end dashboard script., The repository demonstrates forecasting infrastructure rather than a validated trading strategy; it does not report evidence of profitable out-of-sample execution.\nTech:\nPython, yfinance, pandas, NumPy, neuralforecast, Plotly, Dash\nLink: https://github.com/JonathanMa03/Stock-Forecaster\nCategory: Finance / Deep Learning / Dashboarding / Data Pipelines"
     },
     {
-      "id": "05701265c41f2697",
+      "id": "01866cf4b2b8572d",
       "source": "src/data/projects.js",
       "sourceType": "structured-data",
       "title": "Projects",
       "section": "Market Behavior Analysis",
       "url": null,
-      "content": "Name: Market Behavior Analysis\nDescription: Analyzes Yahoo Finance price, volume, and return data to explain how stocks and sectors behave around major market events. The workflow combines exploratory time-series plots, before-and-after return densities, K-Means clustering on average return and volatility, and correlation heatmaps to surface sector sensitivities, co-movement, risk clusters, and potential diversification opportunities through a transparent and reproducible methodology.\nTech:\nPython, yfinance, pandas, scikit-learn, Matplotlib, Seaborn, hvPlot\nLink: https://github.com/JonathanMa03/Market-Shock-Behavior\nCategory: Dashboarding / Data Pipelines / Economics"
+      "content": "Name: Market Behavior Analysis\nDescription: Analyzes Yahoo Finance price, volume, and return data to explain how stocks and sectors behave around major market events. The workflow combines exploratory time-series plots, before-and-after return densities, K-Means clustering on average return and volatility, and correlation heatmaps to surface sector sensitivities, co-movement, risk clusters, and potential diversification opportunities through a transparent and reproducible methodology.\nResults:\nThe workflow produces before-and-after return distributions, price and volume views, correlation heatmaps, and K-Means groupings based on average return and volatility., The outputs make sector sensitivity, cross-asset co-movement, and risk clusters visible around selected historical market events., A reproducible separation of data, notebooks, source modules, and result artifacts supports transparent reruns with different assets or event windows., The project is exploratory: clusters and correlations summarize historical behavior but do not establish causal event effects or guarantee future diversification performance.\nTech:\nPython, yfinance, pandas, scikit-learn, Matplotlib, Seaborn, hvPlot\nLink: https://github.com/JonathanMa03/Market-Shock-Behavior\nCategory: Dashboarding / Data Pipelines / Economics"
     },
     {
       "id": "026c44d159659a87",
@@ -2866,5 +3676,5 @@
       "content": "Label: Tofu's Pick\nDescription: Personally inspected, paw-approved, and curated by the resident spiritual mascot.\nEmbed Url: https://open.spotify.com/embed/track/3qzqexZ8YEYvaLbfGZedfh?utm_source=generator\nHeight: 152"
     }
   ],
-  "contentHash": "a11eec8bb308cfa642e424fd9e40d9bc68a622c19684bcee7cb705b11e0834c4"
+  "contentHash": "b9018447018f408fb81c49cdebd63a9779d395435a4c91e3aea09d25b72ef407"
 }

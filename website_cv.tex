@@ -118,8 +118,8 @@
 \resheading{Work \& Research Experience}
 
 \workentry
-{Affiliate Researcher, Unpaid}
-{06/05/2026 -- Present, 28h weekly}
+{Affiliate Researcher}
+{06/05/2026 -- Present}
 {University of Utah, Steele Center for Translational Medicine}
 {Salt Lake City, UT}
 \begin{tightitemize}
@@ -130,7 +130,7 @@
 
 \workentry
 {Research Assistant, Dr. Tengfei Zhang (Finance)}
-{10/21/2023 -- 05/28/2025, 20h weekly, Noncredited}
+{10/21/2023 -- 05/28/2025}
 {Rutgers University -- Camden}
 {Camden, NJ}
 \begin{tightitemize}
@@ -142,7 +142,7 @@
 
 \workentry
 {Research Assistant, Dr. Tetsuji Yamada (Health Economics)}
-{01/07/2023 -- 05/20/2025, 10h weekly, Credited}
+{01/07/2023 -- 05/20/2025}
 {Rutgers University -- Camden}
 {Camden, NJ}
 \begin{tightitemize}
@@ -154,7 +154,7 @@
 
 \workentry
 {Research Assistant, Dr. Emara Noha (Labor Economics)}
-{01/20/2023 -- 01/30/2024, 6h weekly, Noncredited}
+{01/20/2023 -- 01/30/2024}
 {Rutgers University -- Camden}
 {Camden, NJ}
 \begin{tightitemize}
@@ -181,8 +181,8 @@
 {Undergraduate honors thesis manuscript submitted for publication.}
 
 \pubentry
-{CA-RNN: Multivariate Probabilistic Forecasting under Distribution Shift \href{https://github.com/JonathanMa03/innovative-droBVAR}{(Repository)}}
-{Upcoming}
+{Calibration-Aware Recurrent Neural Networks for Multivariate Probabilistic Forecasting under Distribution Shift \href{https://github.com/JonathanMa03/innovative-droBVAR}{(Repository)}}
+{2026}
 {Master's thesis, Johns Hopkins University.}
 
 %====================
@@ -193,19 +193,22 @@
 
 \workentry
 {Teaching Assistant, Introduction to Data Science}
-{08/312026 -- 12/31/2026, 10h weekly}
+{08/31/2026 -- 12/31/2026}
 {Johns Hopkins University}
 {Baltimore, MD}
 \begin{tightitemize}
-\item Coordinated and proctored biweekly paper quizzes with four other teaching assistants for a class of 290 students, delegating grading and scanning responsibilities and instructing the teaching team on printer and scanner workflows.
+\item Coordinated and proctored biweekly paper quizzes with four other teaching assistants for a class of 270 students, delegating grading and scanning responsibilities and instructing the teaching team on printer and scanner workflows.
+\item Led recitation sessions for the 270-student course, reinforcing Python-based data analysis, statistical learning concepts, and practical problem-solving through guided examples and live debugging.
 \item Provided timely feedback through the learning management system by developing a technical setup guide, launching a dedicated Q\&A thread, and systematically logging student concerns for instructional follow-up.
+\item Coordinated and maintained an assignment-tracking database for online students using Canvas LMS exports, Excel and Google Sheets validation workflows, and Python/pandas reconciliation scripts to monitor submissions, extensions, grading status, and unresolved records.
 \item Developed Quizzr, a Context-Augmented Generation system that produces course-aligned quizzes, answer keys, and audits to support assessment development and quality assurance.
 \item Delivered a guest lecture on Gaussian Mixture Models to the full class, explaining the underlying intuition, probabilistic formulation, and applications of mixture-based clustering.
+\item Hosted extended review office hours before major assessments, providing longer-form walkthroughs of course material, troubleshooting notebooks and technical setup issues, and answering individual and group questions.
 \end{tightitemize}
 
 \workentry
 {Teaching Assistant, Bayesian Statistics for Physical Sciences}
-{01/01/2026 -- 05/15/2026, 10h weekly}
+{01/01/2026 -- 05/15/2026}
 {Johns Hopkins University}
 {Baltimore, MD}
 \begin{tightitemize}
@@ -216,7 +219,7 @@
 
 \workentry
 {Teaching Assistant, Machine Learning Applications in Business}
-{08/20/2024 -- 12/08/2024, 4h weekly}
+{08/20/2024 -- 12/08/2024}
 {Rutgers University -- Camden}
 {Camden, NJ}
 \begin{tightitemize}
@@ -228,7 +231,7 @@
 
 \workentry
 {Statistics \& Calculus Tutor}
-{01/20/2022 -- 05/15/2025, 10h weekly}
+{01/20/2022 -- 05/15/2025}
 {Rutgers University -- Camden}
 {Camden, NJ}
 \begin{tightitemize}
@@ -258,46 +261,48 @@
 {Interpretable Gene Programs or Foundation Models?}
 {\href{https://github.com/JonathanMa03/gene-complexity}{GitHub}}
 \begin{tightitemize}
-\item Conducted a comparative study of processed gene-expression features, sparse dictionary learning, and pretrained scGPT representations for single-cell RNA-sequencing classification using 8,506 human pancreatic cells across ten cell types, evaluating all representations through a common L2-regularized multinomial logistic regression framework.
-\item Evaluated predictive performance using Macro-F1, balanced accuracy, and multiclass log loss, demonstrating that a 64-atom sparse dictionary achieved a 31.25-fold reduction in feature dimensionality while retaining a held-out Macro-F1 of 0.9810, compared with 0.9939 for processed expression and 0.9624 for a custom pretrained scGPT checkpoint.
-\item Conducted retrospective nested donor-held-out validation with matched gene availability, feature standardization, and controlled dictionary initialization to investigate generalization across biological donors and the effects of representation scaling on classifier regularization.
-\item Applied convex optimization theory, Karush--Kuhn--Tucker (KKT) optimality conditions, Gram matrix eigenvalue analysis, and projected-gradient diagnostics to assess sparse-coding accuracy, conditional uniqueness, and the limitations of joint dictionary optimization.
-\item Investigated the interpretability and reproducibility of learned gene programs through sign-aligned atom matching, cosine similarity, gene-weight overlap, and cell-type-specific activation patterns, distinguishing predictive stability from biological identifiability.
+\item Compared processed expression, sparse dictionary learning (SDL), and a frozen scGPT encoder for classifying 8,506 human pancreatic single cells across ten cell types, using the same family of L2-regularized multinomial logistic classifiers and aligned Macro-F1, balanced-accuracy, and log-loss evaluation.
+\item Demonstrated that expression achieved the highest held-out Macro-F1 (0.9939), while a 64-atom SDL representation retained 0.9810 Macro-F1 using 31.25 times fewer coordinates and approximately 11 active atoms per validation cell; the custom scGPT checkpoint achieved 0.9624.
+\item Designed a retrospective nested donor-held-out study with fold-specific preprocessing, matched gene availability, classifier scaling, and controlled dictionary initialization; mean donor Macro-F1 was 0.9246 for expression, 0.9215 for SDL, and 0.8823 for scGPT, with donor variation exceeding the expression--SDL mean difference.
+\item Separated predictive stability from biological identifiability: repeated SDL fits produced similar within-donor classification scores but only moderate atom agreement (0.606 mean matched cosine, 0.344 top-20-gene Jaccard overlap, and 0.572 code correlation), limiting claims about reproducible gene programs.
+\item Applied KKT residuals, Gram-matrix eigenvalues, and projected-gradient diagnostics to verify accurate, conditionally unique sparse encodings while identifying measurable residual nonstationarity in the learned dictionaries.
+\item Packaged the study as a reproducible Python workflow with an installable library, frozen models and prediction artifacts, provenance hashes, cell-ID validation, nested evaluation, and a documented resource contract; concluded that SDL's clearest advantage was interpretable compression rather than superior classification.
 \end{tightitemize}
 
 \projectentry
 {TriAlign (Beyond Textual Similarity in Clinical Trial Eligibility Matching)}
 {\href{https://github.com/JonathanMa03/trialign}{GitHub}}
 \begin{tightitemize}
-\item Developed an agentic framework for clinically meaningful comparison of clinical-trial eligibility criteria, extending the structured extraction capabilities of Modern AutoCrit to support criterion-level agreement assessment and explainable trial-wide eligibility similarity scoring.
-\item Established a version-controlled research corpus of 3,537 reviewed eligibility criteria across 100 clinical trials, incorporating structured clinical attributes, source-text provenance, trial-family auditing, and family-aware training, validation, and testing partitions to mitigate data leakage.
-\item Integrated lexical retrieval methods (TF--IDF and BM25), dense embedding models (MPNet, BioLORD, and BioBERT), deterministic clinical comparisons, and LLM-based judge and critic workflows to identify corresponding eligibility requirements and evaluate clinical agreement beyond textual similarity.
-\item Designed a two-layer criterion importance framework combining within-trial relative ranking and continuous numerical importance weights to aggregate matched and unmatched eligibility requirements into an interpretable trial-wide similarity score, with selectable manual weighting and equal-weight baselines.
-\item Developed human-in-the-loop annotation and review workflows incorporating structured model outputs, source-grounded rationales, numerical consistency constraints, resumable proposal generation, and explicit human approval of provisional LLM-generated importance assessments.
-\item Designed an evaluation framework for assessing criterion-level agreement, retrieval performance, importance-weighting reliability, and trial-wide similarity against independent clinical review, with source-linked score contributions and explicit reporting of unresolved comparisons and missing evidence.
+\item Developed a completed local agent-assisted system for comparing extracted clinical-trial eligibility criteria, combining concept-gated candidate assignment, source-quality checks, exact numeric tools, judge, blind-assessor, and critic reconciliation, explicit abstention, and unmatched-criterion accounting.
+\item Curated and froze 3,537 reviewed criteria across 100 trials with structured clinical fields, source provenance, family-aware partitions, two quarantined trials, checksummed approvals, and 405 scored importance targets from 15 model-held-out test trials.
+\item Fine-tuned a context-aware MPNet importance regressor that achieved 9.57-point trial-macro MAE, 0.532 within-trial rank correlation, and 62.2\% of predictions within ten points; its 0.66-point improvement over TF--IDF plus ridge had a paired 95\% interval of $[-1.71,0.54]$, leaving superiority unresolved.
+\item Benchmarked TF--IDF, BM25, MPNet, BioLORD, and BioBERT retrieval over 3,537 queries and 88,425 saved cross-trial neighbor rows, verifying coverage, same-trial exclusion, finite scores, and repeated-run consistency without overstating clinical relevance in the absence of a judged retrieval benchmark.
+\item Designed a normalized trial-wide score that retains matched and unmatched importance budgets; a saved comparison scored 11.20/100 versus 76.89 when unmatched criteria were discarded, exposing 179 unmatched records, 85.43 loss points, and a broad $[10.60,97.24]$ unresolved-assumption range.
+\item Built a local dashboard with evidence-linked graphs, additive contribution accounting, human edits, cancellation, structured traces, and workbook exports; packaged frozen predictions, model weights, manifests, hashes, integrity checks, and API-free reproduction commands while explicitly documenting that clinical agreement and whole-trial score validity remain unestablished.
 \end{tightitemize}
 
 \projectentry
-{Digital Professor (Course-Aware Agentic Tutoring System)}
+{Digital Professor (Course-Aware Adaptive Tutoring and Assessment)}
 {\href{https://github.com/digital-professor-lab/digital-professor}{GitHub}}
 \begin{tightitemize}
-\item Designing and developing a course-aware agentic tutoring system that captures student work, grounds instructional assistance in instructor-provided course materials, tracks evidence of student understanding, and selects appropriate tutoring interventions.
-\item Designing a modular, course-agnostic system architecture that separates student-work processing, instructional content retrieval, student understanding assessment, and pedagogical decision-making to support extensibility across academic disciplines.
-\item Formulating an evidence-driven student modeling framework that uses observed problem-solving behavior and submitted work to identify conceptual misunderstandings, assess demonstrated knowledge, and inform context-appropriate instructional responses.
-\item Developing a pedagogical decision-making framework that distinguishes between providing conceptual explanations, offering targeted hints, identifying errors, and guiding students through intermediate reasoning steps rather than directly supplying solutions.
-\item Using Calculus as the reference course for initial implementation and validation, with the objective of establishing a transferable framework for evaluating instructional accuracy, course alignment, and the appropriateness of automated tutoring interventions.
+\item Co-developed a working course-aware tutoring system that grounds hints and follow-up questions in instructor-assigned syllabi, lecture notes, and textbooks while preserving document version, page, and line provenance for review.
+\item Integrated the initial application and developed typed and handwritten student-input workflows, transcription confirmation, linked Student Evidence records, adaptive assessment, and shared class-activity infrastructure.
+\item Built adaptive practice supporting multiple-choice, true-or-false, and open responses, with up to three attempts and difficulty selection informed by score, response time, student rating, topic coverage, and available source support.
+\item Implemented professor-mode activities with shareable links and QR codes, anonymous browser identifiers, rejoin behavior, attendance, topic-level performance summaries, and equal weighting of each participant within a topic.
+\item Demonstrated course preparation on Calculus I by mapping six units and 32 concepts, and evaluated an optional passage-support checker on 28 labeled cases, correctly classifying 25 while accepting no unsuitable passages and missing three suitable passages.
+\item Added source-linked diagnostics, automated assessment tests, reproducible local setup, and optional avatar delivery while documenting unresolved source-link formatting, instructor-review needs, privacy controls, classroom scalability, and the absence of measured learning gains.
 \end{tightitemize}
 
 \projectentry
 {CA-RNN (Master's Thesis)}
 {\href{https://github.com/JonathanMa03/innovative-droBVAR}{GitHub}}
 \begin{tightitemize}
-\item Developed the Calibration-Aware Recurrent Neural Network (CA-RNN), a multivariate probabilistic forecasting model that augments joint negative log likelihood with differentiable projected-PIT and temporal PIT-moment penalties to target distributional and sequential calibration during training.
-\item Derived frequentist and variational Bayesian formulations with full-covariance Gaussian predictive heads, then established theoretical limits by proving finite-criterion non-identification, constructing dependent uniform PITs with zero covariance, and relating proper-score regret to quantities outside the calibration loss.
-\item Evaluated RNN, BRNN, CA-RNN, and CA-BRNN across controlled data-generating processes, market regimes, distribution shifts, ablations, and a disjoint external asset panel against historical, VAR, and VAR--GARCH probabilistic benchmarks.
-\item Packaged the model as an installable PyTorch library with modular data, training, prediction, baseline, and evaluation interfaces supporting configurable CPU/GPU execution and reproducible application to new multivariate time-series panels.
-\item Engineered leakage-safe chronological splits, deterministic training/projection/forecast seeds, matched initializations, validation checkpointing, epoch-level loss logging, resumable artifacts, and automated unit tests.
-\item Established a frozen confirmatory protocol with SHA-256 verification, prespecified multi-seed moving-block bootstrap inference, structured CSV/NPZ exports, documented notebooks, and transparent reporting of negative findings and numerical failures.
+\item Developed CA-RNN, a one-step-ahead multivariate recurrent Gaussian forecaster that augments joint negative log likelihood with differentiable projected probability integral transform (PIT) and chronological lagged PIT-moment penalties to target distributional and sequential calibration during training.
+\item Implemented frequentist and variational Bayesian counterparts with history-dependent full-covariance Gaussian predictive heads, enabling controlled comparisons among RNN, BRNN, CA-RNN, and CA-BRNN formulations.
+\item Established theoretical limits of the training objective by constructing distinct forecast laws that agree on a finite PIT grid, a stationary dependent process with uniform PIT marginals and zero lagged linear moments, and an example in which lower calibration error coexists with greater proper-score regret.
+\item Designed calibration-weight sweeps, fixed-budget temporal ablations, paired multi-seed financial experiments, a disjoint external four-asset panel, and replicated Gaussian autoregressions with innovation-scale shifts, with RNN and VAR--GARCH comparisons and moving-block bootstrap sensitivity analyses.
+\item Found that heavier projected-PIT regularization reduced calibration discrepancy over much of the development sweep while worsening proper scores; the lagged penalty improved development interval score and absolute coverage error, while the external-panel calibration difference remained unresolved and Energy Score favored RNN.
+\item Demonstrated that CA-RNN achieved lower values across all reported criteria at both controlled innovation-scale increases, and packaged the study as an installable PyTorch library with leakage-safe splits, deterministic seeds, matched initializations, structured logs, automated tests, frozen artifacts, SHA-256 verification, and transparent reporting of negative and numerical results.
 \end{tightitemize}
 
 \projectentry
